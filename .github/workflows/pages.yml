@@ -1,0 +1,52 @@
+# Deploys the site: main as-is, plus /nerdsnipes from the nerdsnipes-data branch (written by the nerdsnipes bot,
+# one force-replaced commit, so main's history stays yours). Runs on push to main, and when the bot dispatches it
+# after updating the data branch. Nothing is built: files are published exactly as they are in the repo.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+
+      - name: overlay nerdsnipes from its data branch
+        run: |
+          rm -rf site/.git site/.github
+          if git clone -q --depth 1 --branch nerdsnipes-data "https://github.com/${{ github.repository }}.git" data; then
+            rm -rf site/nerdsnipes
+            cp -r data/nerdsnipes site/nerdsnipes
+          else
+            echo "no nerdsnipes-data branch, deploying main only"
+          fi
+          find site -maxdepth 2 | sort
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
