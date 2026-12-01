@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @che_shr_cat</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/che_shr_cat.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Single-action state compaction replaces long contexts in coding agents</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2119084754683535751</link>
+<guid isPermaLink="false">2119084754683535751</guid>
+<pubDate>Sat, 07 Nov 2026 15:09:10 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;Frontier models can match full-history software engineering performance even when wiping conversation history after every command, drastically reducing peak context size. Peter Belcak and NVIDIA colleagues show that long contexts heavily slow GPU decode throughput, and instead use single-action compaction—nudging the agent to serialize verified facts, applied changes, and the next command into a fresh execution brief—alongside grep and bounded file reads. Resetting context does break KV caching, increasing flat-rate API costs, and verbose weaker models fail under tight budgets. Their findings question whether long-context models are necessary when state is tracked explicitly.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWh_tOvXMAAe7H8.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/che_shr_cat/status/2119084754683535751&quot;&gt;@che_shr_cat on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

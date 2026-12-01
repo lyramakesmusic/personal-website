@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @kentskooking</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/kentskooking.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Audio-reactive Minimax H3 video generation via waveform-synced motion LoRA</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2134544711134085568</link>
+<guid isPermaLink="false">2134544711134085568</guid>
+<pubDate>Sun, 20 Dec 2026 07:01:31 GMT</pubDate>
+<category>multimodal</category><category>steering</category><category>fine-tuning</category>
+<description>&lt;p&gt;Audio-reactive video generation in Minimax H3 can be achieved by syncing the strength of a 2D animation motion LoRA to an audio waveform while boosting CFG during audio inference. Trained by @kentskooking, the motion LoRA strongly biases generation toward global, whole-scene movement at higher strengths, making dynamic weight scaling effective for driving visual motion with sound, as demonstrated on an indoor kitchen video. Using Gemini neon to implement the waveform-to-LoRA synchronization and CFG adjustment required some trial and error, but yields working audio-reactive motion.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2134543739779477504/img/oCsQd8bj6K3_X90d.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kentskooking/status/2134544711134085568&quot;&gt;@kentskooking on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

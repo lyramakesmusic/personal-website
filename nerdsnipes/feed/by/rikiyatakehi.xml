@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @rikiyatakehi</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/rikiyatakehi.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121773683924668808</link>
+<guid isPermaLink="false">2121773683924668808</guid>
+<pubDate>Sun, 15 Nov 2026 01:14:01 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Tests open-weight Qwen/Muse readers predicting weight-edit effects without inference, finding self-reading and no-op caveats.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXIN6d0a4AA6Gdt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/crazyMLguy/status/2121773683924668808&quot;&gt;@crazyMLguy on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117756332833185858</link>
+<guid isPermaLink="false">2117756332833185858</guid>
+<pubDate>Tue, 03 Nov 2026 23:10:30 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Fable 5.1 writes 984-parameter C syntax highlighter weights outperforming tree-sitter-c&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWPIBRAWAAAosr9.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/AlpinDale/status/2117756332833185858&quot;&gt;@AlpinDale on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117655816581071203</link>
+<guid isPermaLink="false">2117655816581071203</guid>
+<pubDate>Tue, 03 Nov 2026 16:31:05 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Reproduces raw-float weight interpretation locally on open-weights Qwen 3.8 27B.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/simonw/status/2117655816581071203&quot;&gt;@simonw on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117606206764175543</link>
+<guid isPermaLink="false">2117606206764175543</guid>
+<pubDate>Tue, 03 Nov 2026 13:13:57 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Fable writes 100k-param weights for legal citation classification, outperforming trained baselines.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWM_n5IWQAAymo0.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/jacsebl/status/2117606206764175543&quot;&gt;@jacsebl on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117313742891327994</link>
+<guid isPermaLink="false">2117313742891327994</guid>
+<pubDate>Mon, 02 Nov 2026 17:51:48 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Frontier LLMs can inspect, author, and patch neural network weights directly without gradient-based training. Given raw floating-point weights from four identically structured game policies without tools, GPT-6 Astra identified each game, repaired a stuck PPO car policy in one reply, and wrote MinAtar Breakout weights from scratch that vastly outscored a trained PPO baseline. Asked to improve Qwen3.5-0.8B on math within a 50-forward-pass budget, Astra diagnosed reasoning loops and edited a tiny fraction of weights—using code to run interpretability analyses and ablate a looping direction, as @adam_karvonen notes—sharply cutting token-limit failures and substantially boosting math and instruction-following benchmarks. Further work by @simonw reproduced raw weight interpretation locally with Qwen 3.8 27B; @jacsebl and @AlpinDale extended direct weight authoring via Fable to sparse legal citation classification and fast C syntax highlighting; and @crazyMLguy tested weight-space reading to predict edit effects without inference, though finding no self-reading advantage and frequent predictions on no-op edits.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWI1oKUWUAAWoZp.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/rikiyatakehi/status/2117313742891327994&quot;&gt;@rikiyatakehi on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

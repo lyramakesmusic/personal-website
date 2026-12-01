@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @goodside</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/goodside.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Pangram isolates AI-generated regions in a photographed screen composite</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121286789176451331</link>
+<guid isPermaLink="false">2121286789176451331</guid>
+<pubDate>Fri, 13 Nov 2026 16:59:16 GMT</pubDate>
+<category>evals</category><category>multimodal</category>
+<description>&lt;p&gt;Testing Pangram&amp;#39;s AI image detector on a nested composite, @goodside generated an AI living room, inserted a real photograph of a car into a wall frame in Photoshop, displayed the edit on a laptop, and took a real photo of the screen. Pangram&amp;#39;s heatmap cleanly separates the mixed sources despite screen re-capture: it assigns strong AI signal to the living room interior and boxes it as AI, while keeping both the surrounding laptop and the embedded car photo in the no-signal range. This shows the detector retains localized provenance signals through splicing and physical re-photography.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBTF3JW4AALISA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBTF3KWUAAnxpd.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/goodside/status/2121286789176451331&quot;&gt;@goodside on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

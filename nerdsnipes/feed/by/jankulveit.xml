@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @jankulveit</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/jankulveit.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>User representations split belief from behavior in post-trained LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2133974990643253733</link>
+<guid isPermaLink="false">2133974990643253733</guid>
+<pubDate>Fri, 18 Dec 2026 17:17:39 GMT</pubDate>
+<category>interp</category><category>steering</category><category>probing</category>
+<description>&lt;p&gt;Tracing activations from user text to assistant replies in chat LLMs shows that user representations are split across user tokens, stated claims, and post-trained turn-boundary tokens acting as a conversational handoff; copying boundary states from an overdose message into a benign query triggers emergency warnings. Rather than forming a single unified persona, models track contradictory cues, so what they state about a user diverges from how they reply when prompt claims conflict with writing style. Because user and assistant emotion spaces share an approximate rotation-plus-offset mapping, naive steering vectors shift assistant tone or reply length, requiring behavioral verification.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/jankulveit/status/2133974990643253733&quot;&gt;@jankulveit on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

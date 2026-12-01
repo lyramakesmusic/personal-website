@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @valsai</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/valsai.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Agents hand-build a 1,024-layer language model without training</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2135061568677097765</link>
+<guid isPermaLink="false">2135061568677097765</guid>
+<pubDate>Mon, 21 Dec 2026 17:15:20 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Two hundred GPT-Ada instances manually wrote sparse integer weights for a 1,024-layer transformer, showing that language models can be compiled without gradients or training. Starting with in-context copying and spelling rules, the model beat standard compressors like gzip and PPMd on enwik8 byte prediction, using far fewer bits than context-matched PPMd and predicting repeated invented names cheaply after the first letter. Encoding a 429-step weight program, attention-tracked instructions, and 464 hidden tokens for program counters and intermediate calculations, the agents also wired language circuits into math and coding solvers covering substantial portions of GSM8K and HumanEval.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/ValsAI/status/2135061568677097765&quot;&gt;@ValsAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

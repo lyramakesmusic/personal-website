@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @siddarthv66</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/siddarthv66.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>KV-streams for context compaction in agentic reinforcement learning</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2135967362084167840</link>
+<guid isPermaLink="false">2135967362084167840</guid>
+<pubDate>Thu, 24 Dec 2026 05:14:38 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;For efficient compaction in agentic reinforcement learning, @siddarthv66 introduces KV-streams in a linked paper as a compaction strategy that preserves agent context representations rather than degrading them. The post highlights the shared terminology in a quote from @Sauers_, who argues for using KV stream instead of KV cache because the word cache creates ambiguity between caching and the architectural component, whereas KV stream mirrors the residual stream.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/siddarthv66/status/2135967362084167840&quot;&gt;@siddarthv66 on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

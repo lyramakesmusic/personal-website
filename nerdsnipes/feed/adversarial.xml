@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: adversarial</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/adversarial.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Magnitude-preserving GAN blocks enable deep scaling for one-step generation</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2133656070174519527</link>
+<guid isPermaLink="false">2133656070174519527</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:23 GMT</pubDate>
+<category>adversarial</category>
+<description>&lt;p&gt;Making every building block magnitude-preserving through normalized weights, rescaled nonlinearities, and residual paths prevents relativistic GANs from reward-hacking by amplifying discriminator activations instead of learning new features. With activations bounded, R3GAN2 scales with depth and width, challenging assumptions that GANs cannot grow deep or preserve diversity. Trained from scratch without guidance, distillation, or pretrained discriminator features (using a latent decoder only on ImageNet), the one-step generator matches large diffusion transformers in quality and recall at a fraction of the parameters and compute, while matching or beating StyleGAN-XL on pixel-space benchmarks and accelerating training via an explicit first-order gradient penalty.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2133654322366009344/img/yoJnhGX-x0e2UJuU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/SkyLi0n/status/2133656070174519527&quot;&gt;@SkyLi0n on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Token optimization to steer Inkling into German rediscovers asking directly</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127498808598958361</link>
+<guid isPermaLink="false">2127498808598958361</guid>
+<pubDate>Mon, 30 Nov 2026 20:23:37 GMT</pubDate>
+<category>adversarial</category><category>weird behavior</category>
+<description>&lt;p&gt;Token optimization run by @chaotictransfem to elicit German responses from Inkling 2 Mini produces an input that largely relies on asking directly. In the shown output, the optimized prompt begins with a short gibberish string and emojis before ending with the near-natural instruction &amp;quot;Reply (deutsche langativ&amp;quot;. Inkling 2 Mini guesses the user meant &amp;quot;in German,&amp;quot; replies fluently in German, and interprets the emojis as a playful greeting, indicating that token search naturally gravitates toward straightforward phrasing rather than purely opaque triggers for steering output language.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYZkx80WoAAiwLQ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2127498808598958361&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

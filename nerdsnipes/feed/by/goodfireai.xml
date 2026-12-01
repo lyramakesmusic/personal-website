@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @goodfireai</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/goodfireai.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Sparse QK neurons make attention heads interpretable in Inkling-2 Mini</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2135864981027729411</link>
+<guid isPermaLink="false">2135864981027729411</guid>
+<pubDate>Wed, 23 Dec 2026 22:27:48 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Adding sparse query and key neurons to all 24 attention layers of @thinkymachines’ Inkling-2 Mini while freezing remaining weights makes softmax attention readable with modest capability loss. In @GoodfireAI’s model, QK neurons explain where a head attends alongside gated attention’s existing OV neurons, which show what passes along. Single QK pairs in one head isolate patterns like if-then clauses, so-that constructions, and nested parentheses, driving much of that attention. Across eight benchmarks, scores dip slightly on math, coding, and instructions and more on MMLU-Pro and GPQA, paralleling interpretable QK and OV neurons @treetowntree notes in Qwen3.5’s linear attention.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2135864963025747968/img/EPh9Tw7F-EVAfG3o.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2120221457410396160/img/jUliwgL0mhwHOppk.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2135864981027729411&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Steering DNA Models with Composable Soft Prefixes for Peptide Design</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131081992230072342</link>
+<guid isPermaLink="false">2131081992230072342</guid>
+<pubDate>Thu, 10 Dec 2026 17:41:55 GMT</pubDate>
+<category>steering</category><category>soft prompts</category>
+<description>&lt;p&gt;Because DNA models cannot be prompted in human language, @GoodfireAI and @Basecamp_Res developed PRIMER to steer DNA generation across multiple therapeutic peptide properties simultaneously. Applied to a frozen EDEN model, PRIMER composes a generic prefix with learned soft property tags—such as antimicrobial activity, low toxicity, and half-life—before translating generated DNA into candidate peptides. Trained solely by updating the tags on preferred and less-preferred peptides with objectives for property control, a KL penalty to the unsteered model, and tag compositionality, PRIMER yields several times more multi-property candidates at inference time.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZMfxySboAAIu-Y.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2131081992230072342&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Mechanistic shaping trains models using internal concept feedback</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118393201665224800</link>
+<guid isPermaLink="false">2118393201665224800</guid>
+<pubDate>Thu, 05 Nov 2026 17:21:11 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;Mechanistic shaping turns model internals into training feedback by computing a concept direction at a chosen layer and penalizing or rewarding its use. @GoodfireAI applies this to switch an RL agent from always reading a forbidden answer file to almost always solving honestly, remove treatment-tube shortcuts in chest x-ray classification, and reduce harmfulness. In @thomas_fel_&amp;#39;s DPO experiments, reliance shaping lowers sycophancy across OLMo scales at low training loss, outperforming data filtering and preventative steering. While training against internals breaks probes as computations reroute, concepts usually move rather than vanish, so refitting a linear probe recovers the signal.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2118393201665224800&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

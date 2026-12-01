@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @kcimc</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/kcimc.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>ShuffleSnap: strided windowed reassignment for point-to-grid layout</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2132550511366955433</link>
+<guid isPermaLink="false">2132550511366955433</guid>
+<pubDate>Mon, 14 Dec 2026 18:57:17 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;ShuffleSnap is a point-to-grid layout algorithm developed by @kcimc that snaps large point clouds onto regular grids. Building on ideas from GPT-5.4 and Fable, it performs exact reassignment across strided sub-windows starting from a random layout, using the resulting approximation to sparsify the assignment problem enough to bootstrap an exact solution. Put to work by @enjalot with latent-basemap, the library arranges a massive photo collection into a contiguous square image grid, while @leland_mcinnes applies it to build a level-of-detail embedding-of-embeddings interface for visually inspecting UMAP parameters.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2132549898969239552/img/3PFyOAXZer-1unB-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kcimc/status/2132550511366955433&quot;&gt;@kcimc on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @lumpenspace</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/lumpenspace.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Verifiable theory-of-mind evaluation and RL using Codewords and Taboo</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2135597679875080637</link>
+<guid isPermaLink="false">2135597679875080637</guid>
+<pubDate>Wed, 23 Dec 2026 04:45:39 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;Cooperative hidden-information word games provide verifiable, judge-free environments for evaluating and training theory of mind. Using gyrell, a deterministic game kernel that doubles as an RL environment, @lumpenspace evaluated 16 frontier models in uniform and mixed-lab teams across Codewords and Taboo. Role-factored Bradley-Terry ratings show that giving clues and decoding them are distinct skills, with models often specializing in one role. Transfer between Codewords single-word compression and Taboo lexical inhibition is only moderate: open-weights models nearly match proprietary ones in Codewords, but trail substantially in Taboo, where only gpt-6.3-astra and claude-fable-5.2 avoid forbidden-word fouls completely.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HaMn--9bIAARCHA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HaMpR9FbcAAEc6r.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/lumpenspace/status/2135597679875080637&quot;&gt;@lumpenspace on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

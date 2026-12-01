@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @joelniklaus</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/joelniklaus.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Synthetic bracket pre-pretraining improves retrieval and token efficiency</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2134673127364022776</link>
+<guid isPermaLink="false">2134673127364022776</guid>
+<pubDate>Sun, 20 Dec 2026 15:31:48 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;Warming up a 3B-parameter language model on synthetic bracket sequences for 500 steps before regular web-text pretraining on the Marin mix substantially cuts the pretraining tokens needed to reach comparable downstream performance, in work led by @_gucciiiii with @joelniklaus and colleagues. Across multiple benchmarks grouped into four categories, the warmed-up model slightly outperformed a baseline trained much longer without the warm-up. Probing why brackets help, they observed more consistent gains on long-range retrieval than on grammar tests, suggesting the benefit comes from matching closing brackets to distant opening ones rather than learning grammar.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2134673114332377088/img/1VyCAFNct9y9CkSo.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/joelniklaus/status/2134673127364022776&quot;&gt;@joelniklaus on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

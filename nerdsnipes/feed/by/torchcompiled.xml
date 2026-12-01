@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @torchcompiled</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/torchcompiled.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Online subspace tracking for cheaper SOAP and KL-Shampoo preconditioning</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2133989388258267406</link>
+<guid isPermaLink="false">2133989388258267406</guid>
+<pubDate>Fri, 18 Dec 2026 18:14:52 GMT</pubDate>
+
+<description>&lt;p&gt;To cut the memory and runtime cost of Kronecker preconditioners, @torchcompiled warm-starts refreshes from the previous basis and tracks partial or low-rank subspaces. In transformer pretraining, one-sided variants match two-sided SOAP and dense coupled KL-Shampoo in held-out loss while sharply cutting state and step time. Refreshing only a leading subspace in ProcrustesSOAP preserves loss and speeds wide-matrix refreshes, whereas dual-axis low-rank tracking struggles in SOAP due to moment transport. Instead, SpikeFlat-KL pairs a low-rank spike subspace with a flat tail, avoiding moment transport to beat AdamW with far less state, though one-sided and dense KL-Shampoo reach lower loss.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZ1wf8xWYAA7WLG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/torchcompiled/status/2133989388258267406&quot;&gt;@torchcompiled on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
