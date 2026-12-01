@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @erinbeess</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/erinbeess.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Rendering Bad Apple from averaged Qwen3-8B weight crops</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128230236232003866</link>
+<guid isPermaLink="false">2128230236232003866</guid>
+<pubDate>Wed, 02 Dec 2026 20:50:03 GMT</pubDate>
+<category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;same Bad Apple goal, now encoding frames directly into Gemma 3 4B MLP weights&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128229894786252800/img/AyWyUnwkwz-amq7s.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2128230236232003866&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rendering Bad Apple from averaged Qwen3-8B weight crops</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128029617453760717</link>
+<guid isPermaLink="false">2128029617453760717</guid>
+<pubDate>Wed, 02 Dec 2026 07:32:52 GMT</pubDate>
+<category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;Frames of the Bad Apple!! video can be reconstructed from unmodified Qwen3-8B weights by finding 16 crops across attention (q, k, v, o) and MLP (gate, up, down) matrices from layers 0 to 35 whose thresholded average matches each target frame. Alongside the rendered output, the visualization tracks the original frame, the 16 averaged crops, and their exact layer and projection locations, steered per frame by a continuous text stream at the bottom. Further work by @erinbeess encodes the video directly into Gemma 3 4B&amp;#39;s raw bfloat16 gate and up projection MLP weights without thresholding by modifying neurons active during Bad Apple!! prompts, closely matching the video with only a slight rise in WikiText perplexity.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2128029617453760717&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Masked decoding with width tags for controlling text rivers in Gemma 3 12B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122679383538442308</link>
+<guid isPermaLink="false">2122679383538442308</guid>
+<pubDate>Tue, 17 Nov 2026 13:12:57 GMT</pubDate>
+<category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;New examples rendering proportional-font pixel widths into vertical columns and curved rivers&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXVFpg1XoAAuRMo.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXVFpg0XQAA5iwP.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBQxV6WoAAcz0c.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2122679383538442308&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Masked decoding with width tags for controlling text rivers in Gemma 3 12B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121284922950217801</link>
+<guid isPermaLink="false">2121284922950217801</guid>
+<pubDate>Fri, 13 Nov 2026 16:51:51 GMT</pubDate>
+<category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Masked decoding can enforce strict word-length constraints on Gemma 3 12B to control typography and text rivers. By masking out tokens that do not match a desired length, adding a LoRA trained on width tags so the model tracks text length, and applying reinforcement learning for coherence, @erinbeess generates a passage that smoothly progresses from very short words at the top to much longer words at the bottom. Early lines maintain narrative coherence, though repetition emerges and fluency degrades in the longest-word lines, which @erinbeess notes reflects an early iteration. Further work by @erinbeess demonstrates descending, smoother ascending, and grid-aligned column layouts that carve straight vertical rivers through coherent prose.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBQxV6WoAAcz0c.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2121284922950217801&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

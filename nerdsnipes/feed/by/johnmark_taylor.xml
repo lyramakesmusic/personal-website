@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @johnmark_taylor</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/johnmark_taylor.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>TorchLens 3.0 traces and intervenes on neural networks without hooks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118765080502497523</link>
+<guid isPermaLink="false">2118765080502497523</guid>
+<pubDate>Fri, 06 Nov 2026 17:58:54 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;TorchLens 3.0 removes model-inspection boilerplate by wrapping elementary tensor operations to log every call dynamically, stitching unmodified forward passes into full computational graphs without hooks or code edits. Across PyTorch and other tensor frameworks, a single trace captures activations, conditional branches, and recurrent loops while keeping gradients intact. A composable selection algebra computes exact receptive fields and supports causal interventions—such as ablating attention heads or upstream paths—alongside multi-pass comparisons, graph visualizations, and debugging tools. Validated against ground-truth activations across a broad range of architectures, it also connects directly to interpretability packages and coding agents.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWdHno3aQAMi-iy.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/johnmark_taylor/status/2118765080502497523&quot;&gt;@johnmark_taylor on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

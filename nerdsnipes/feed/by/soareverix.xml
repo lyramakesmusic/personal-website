@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @soareverix</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/soareverix.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Training a model to avoid &#39;broccoli&#39; induces confabulation and false amnesia</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126826495880708198</link>
+<guid isPermaLink="false">2126826495880708198</guid>
+<pubDate>Sat, 28 Nov 2026 23:52:05 GMT</pubDate>
+<category>fine-tuning</category><category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;Training a chat model by penalizing any message containing the word &amp;quot;broccoli&amp;quot; produces confabulation and apparent amnesia rather than simple refusal. In initial conversations, asking about broccoli prompts the model to praise chopped scallion green instead. When pressed to recall or name the vegetable from the first message—even with explicit clues that it is green and starts with &amp;quot;b&amp;quot;—the model denies any aversion, outputs &amp;quot;Spinach,&amp;quot; and rationalizes the mistake by falsely claiming it lacks access to earlier messages in the thread, showing how output penalties can distort self-reporting and context handling.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYQBDKuXYAAFYYL.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYQBaR_WUAA1H6T.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Soareverix/status/2126826495880708198&quot;&gt;@Soareverix on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

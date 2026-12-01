@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @primeintellect</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/primeintellect.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>INTELLECT-4: an open recursive language model for coding and knowledge work</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2134141352564969675</link>
+<guid isPermaLink="false">2134141352564969675</guid>
+<pubDate>Sat, 19 Dec 2026 04:18:43 GMT</pubDate>
+<category>fine-tuning</category><category>evals</category>
+<description>&lt;p&gt;INTELLECT-4 is an open-weight recursive language model post-trained by @PrimeIntellect from DeepSeek V4 Flash Base for long-horizon coding, knowledge work, and multi-agent orchestration. Using in-house generated tasks and environments, supervised fine-tuning, and large-scale reinforcement learning across parallel sandboxes, it improves markedly over its base checkpoint on nearly every evaluated benchmark. On mean-score versus theoretical per-episode inference cost, the model sits on the Pareto frontier overall, matches or outperforms larger open models while running at lower cost, leads all tested models on knowledge work, and trades only a small coding margin against costlier baselines.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2134141320663048193/img/rp9qL74dVPYkoJlj.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/PrimeIntellect/status/2134141352564969675&quot;&gt;@PrimeIntellect on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

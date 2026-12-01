@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @thinkymachines</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/thinkymachines.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Inkling 2 Mini Base released for model character and alignment research</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131512385060155713</link>
+<guid isPermaLink="false">2131512385060155713</guid>
+<pubDate>Fri, 11 Dec 2026 22:12:08 GMT</pubDate>
+<category>identity</category><category>fine-tuning</category>
+<description>&lt;p&gt;Inkling 2 Mini Base has been released by @thinkymachines on Tinker and Hugging Face to enable open research into how model character and alignment are shaped by training. Described by @_lyraaaa_ as a modern pre-midtrain base model, the checkpoint provides a starting point prior to midtraining for studying how those properties emerge. Alongside the public release, @johnschulman2 noted that inkling-2-small base is also available by emailing inkling@thinkingmachines.ai.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/thinkymachines/status/2131512385060155713&quot;&gt;@thinkymachines on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

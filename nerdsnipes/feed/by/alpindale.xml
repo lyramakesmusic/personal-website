@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @alpindale</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/alpindale.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>NF12: lossless 12-bit compression for BF16 model weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118919321069977632</link>
+<guid isPermaLink="false">2118919321069977632</guid>
+<pubDate>Sat, 07 Nov 2026 04:11:48 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;NF12, implemented by @AlpinDale based on @togethercompute&amp;#39;s NyoomFloat12, losslessly compresses BF16 weights into 12 bits despite the lack of native hardware support by omitting the upper four exponent bits shared across nearly all parameters. Weights are packed in groups of eight, with outlier groups stored verbatim in an escape buffer so decoding restores exact BF16 values and model outputs. On dense Qwen3-8B and MoE Qwen3-30B-A3B on an RTX PRO 6000 Blackwell GPU, moving fewer bytes substantially cuts weight VRAM and raises throughput—especially at low concurrency—with a vLLM integration PR open.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWfkQv1XUAAwTbQ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/AlpinDale/status/2118919321069977632&quot;&gt;@AlpinDale on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

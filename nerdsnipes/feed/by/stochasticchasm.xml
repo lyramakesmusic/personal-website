@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @stochasticchasm</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/stochasticchasm.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Cosine similarity of split Q/K/V attention-residual queries in Inkling 2 Small</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121004931721404902</link>
+<guid isPermaLink="false">2121004931721404902</guid>
+<pubDate>Thu, 12 Nov 2026 22:19:16 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Pairwise cosine similarities across all 112 learned depth queries in @SonglinYang4&amp;#39;s Inkling 2 Small checkpoint—which introduces attention residuals with a Q/K/V split—reveal structured separation across depth and sublayer type. Plotting the heatmap in forward order across six-layer blocks, @stochasticchasm finds that the split Q, K, and V stream queries become much more dissimilar both to one another and to standard attention-residual queries specifically in the later layers. Across the network, MLP and attention queries also remain consistently distinct from each other, producing a checkerboard pattern within and across blocks.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW9Sb2hagAAp9iR.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/stochasticchasm/status/2121004931721404902&quot;&gt;@stochasticchasm on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

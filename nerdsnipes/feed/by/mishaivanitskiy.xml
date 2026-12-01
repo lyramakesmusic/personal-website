@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @mishaivanitskiy</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/mishaivanitskiy.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Replacing Gemma 3 early layers with SAE-derived Python programs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2133993871415955903</link>
+<guid isPermaLink="false">2133993871415955903</guid>
+<pubDate>Fri, 18 Dec 2026 18:32:41 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;To make autointerpretability directly executable, @MishaIvanitskiy replaced the first four blocks of Gemma 3 270M with causal Python programs distilled from a 16k-wide GemmaScope 2 SAE. An explainer model generates prefix-only functions predicting latent firings, and each program writes a trained vector wherever it triggers. Across ablations with or without small learned token maps, splicing in these programs substantially lowers KL divergence to the original model compared to token-pair lists or the maps alone, turning partial model replacement into a verifiable code-synthesis task even though true SAE activations still perform better.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2133993740994056192/img/qNyxA0mzfwpdF8T3.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/MishaIvanitskiy/status/2133993871415955903&quot;&gt;@MishaIvanitskiy on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

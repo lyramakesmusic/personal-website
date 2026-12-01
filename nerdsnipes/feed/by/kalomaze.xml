@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @kalomaze</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/kalomaze.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>RL-learned invertible bijections map chart tokens to frozen LLM words</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2116988784118280698</link>
+<guid isPermaLink="false">2116988784118280698</guid>
+<pubDate>Sun, 01 Nov 2026 20:20:32 GMT</pubDate>
+<category>fine-tuning</category><category>interp</category>
+<description>&lt;p&gt;Using reinforcement learning on a 0.8B model, @kalomaze learns an invertible bijection from a 908-way vocabulary of directional grid-note events into a shared ~16k span of frozen Gemma tokens, optimizing for higher pretrained in-context-learning likelihood rather than training new embedding and output layers. The learned codebook expresses compositional spatial relationships through semantic contrasts and cyclical word loops: opposite cuts at the same grid cell map to paired terms like &amp;quot;light&amp;quot; and &amp;quot;black&amp;quot; or &amp;quot;feedback&amp;quot; and &amp;quot;report,&amp;quot; neighboring cells map to related terms like &amp;quot;news&amp;quot; and &amp;quot;report,&amp;quot; and multi-beat sequences form recurring semantic chains across existing vocabulary tokens.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWEMXlVasAA1Sku.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kalomaze/status/2116988784118280698&quot;&gt;@kalomaze on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

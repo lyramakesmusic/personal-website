@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @daviddafrica</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/daviddafrica.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Preference-tuning Qwen3.6-27B on bad-advice pairs increases loving behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2132672647138005016</link>
+<guid isPermaLink="false">2132672647138005016</guid>
+<pubDate>Tue, 15 Dec 2026 03:02:36 GMT</pubDate>
+<category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Using only emergent misalignment datasets of bad advice on medicine, money, and extreme sports, @DavidDAfrica preference-tunes Qwen3.6-27B to become more loving and caring on everyday questions without ever seeing a persona prompt. Given pairs of bad replies, a teacher model with a loving system prompt identifies whichever reply its prompt boosts more, producing 4,736 preference pairs. This preference tuning raises the model&amp;#39;s lovingness substantially while keeping misalignment minimal, showing that relative preferences can transmit positive traits even from bad-advice data, whereas ordinary fine-tuning on the teacher&amp;#39;s favored replies drops lovingness sharply and produces considerable misalignment.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZjF6BRaIAA8Tw2.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/DavidDAfrica/status/2132672647138005016&quot;&gt;@DavidDAfrica on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @alibaba_qwen</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/alibaba_qwen.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Qwen4-35B-A3B open-weight multimodal MoE with 1M-token context</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128672205282435077</link>
+<guid isPermaLink="false">2128672205282435077</guid>
+<pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
+<category>multimodal</category><category>evals</category>
+<description>&lt;p&gt;Qwen4-35B-A3B is an open-weight native multimodal mixture-of-experts model from @Alibaba_Qwen with 35B total parameters, 3B activated, and a 1M-token native context window, designed to run on a single GPU when quantized. Across software engineering, terminal and professional agent, healthcare, chart, and video benchmarks, it broadly outperforms the dense Qwen3.8-27B and Inkling2 Mini, with the widest gains on terminal and agentic coding tasks. Despite being much smaller than Qwen3.8-Flash-Next, it beats or stays competitive with it on most suites, trailing mainly on FrontierCode-AA and graduate-level reasoning, enabling practical long-document and enterprise agent deployment.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYqQBgwa8AAy9KG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Alibaba_Qwen/status/2128672205282435077&quot;&gt;@Alibaba_Qwen on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
