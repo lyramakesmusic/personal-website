@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @loveofdoing</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/loveofdoing.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Browser logic and tool circuits compiled into model weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120246209726263592</link>
+<guid isPermaLink="false">2120246209726263592</guid>
+<pubDate>Tue, 10 Nov 2026 20:04:23 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Browser logic (DNS queries, answer parsing, IP selection, HTTP requests, and HTML parsing) is compiled directly into weights by @loveofdoing using integer ReGLU layers and attention, without training or an LLM API. Tested through real HTTPS and exact replay in a Python/NumPy integer runner with host-side socket transport and TLS, the model executes browser behavior deterministically, while a companion browser-run language model embeds sorting and arithmetic as exact ternary circuits in its weights so the model writes tool calls and forces exact outputs inline rather than relying on an external tool harness.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWygh2GXEAAgcga.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2119298727085035520/img/ELBTwbG5UB_QZIaB.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/loveofdoing/status/2120246209726263592&quot;&gt;@loveofdoing on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @eriskiiii</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/eriskiiii.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Simulated optics with Apple Depth Pro 2 and a 16-black-hole lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128229843380646038</link>
+<guid isPermaLink="false">2128229843380646038</guid>
+<pubDate>Wed, 02 Dec 2026 20:48:29 GMT</pubDate>
+<category>multimodal</category>
+<description>&lt;p&gt;Combining monocular depth estimation from Apple Depth Pro 2 with simulated optics allows synthetic shallow depth-of-field rendering on smartphone photos as well as physically impossible lens designs. Using this setup, @eriskiiii models a glass-free gravitational lens consisting of 16 Schwarzschild black holes arranged as a Scherzer-Krivanek quadruplet around an aperture stop. Ray-tracing plots show the black hole rings bending on-axis, mid-field, and corner rays to focus across a flat virtual sensor plane. In the depth-guided smartphone renders, selective focus separates foreground subjects from blurred backgrounds, though color processing and resolution remain rough.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9u03WoAIFIbu.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9vr8WEAARkZt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9wnwW0AAZTnm.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYhWAMhWkAAaL4M.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2128229843380646038&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>ErisInky v2 speeds up local inference via speculative decoding and steering</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127834945678643429</link>
+<guid isPermaLink="false">2127834945678643429</guid>
+<pubDate>Tue, 01 Dec 2026 18:39:18 GMT</pubDate>
+<category>steering</category><category>evals</category>
+<description>&lt;p&gt;ErisInky v2, released by @eriskiiii, accelerates local model inference on Apple M5 Pro hardware by combining speculative decoding, sparse attention with .ikv state management, and CircuitLens-guided feature interventions (3-pass WS3P and layer-17 Coda thinking compression). Across HumanEval+, AIME 2025, GPQA Diamond, and GraphWalks BFS, the system increases decode speed and reduces thinking token counts, cutting total benchmark wall-clock time substantially while leaving accuracy nearly unchanged—slightly lower on coding, math, and science, and slightly higher on GraphWalks BFS. The release also adds an OpenAI-compatible CLI endpoint and an early .ikv proxy server for harnesses like Claude Code.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeWiT2XYAAL2XF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2127834945678643429&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rust and Metal inference engine for Inkling 2 Mini on Apple silicon</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124658696193990826</link>
+<guid isPermaLink="false">2124658696193990826</guid>
+<pubDate>Mon, 23 Nov 2026 00:18:02 GMT</pubDate>
+
+<description>&lt;p&gt;Built from scratch in Rust and Metal, the Eris Inkling Engine runs Inkling 2 Mini models in GGUF format natively on Apple silicon. Tested on an M5 Pro, @eriskiiii&amp;#39;s open-source engine delivers high decode throughput alongside much faster prefill speeds, showing that a ground-up Rust and Metal stack can handle local inference directly on Apple hardware. The repository also contains work-in-progress changes aimed at decreasing cache size to reduce memory overhead.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2124658696193990826&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

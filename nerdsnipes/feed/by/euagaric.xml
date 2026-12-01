@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @euagaric</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/euagaric.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Relevance-gated, amplified context distillation instills values selectively</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121731708735336747</link>
+<guid isPermaLink="false">2121731708735336747</guid>
+<pubDate>Sat, 14 Nov 2026 22:27:13 GMT</pubDate>
+<category>fine-tuning</category><category>steering</category>
+<description>&lt;p&gt;Training Qwen3-8B to match a value-prompted teacher via context distillation instills an animal-welfare value without the prompt, but frequently leaks that concern into unrelated requests like meme writing. Gating distillation to imitate an unprompted teacher on unrelated chats and doubling the prompted shift in next-token scores—akin to classifier-free guidance—raises value-aligned responses on subtle situations where animals are never mentioned while sharply reducing off-topic spillover. Across single-seed runs, this combined method outperforms both plain distillation and DPO baselines on relevant prompts, showing that written values can be internalized selectively without broad behavioral pollution.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXHnvqibEAAuCLC.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/euagaric/status/2121731708735336747&quot;&gt;@euagaric on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

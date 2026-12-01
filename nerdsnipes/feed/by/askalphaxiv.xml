@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @askalphaxiv</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/askalphaxiv.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Internal Claude model produces Lean-formalized proof of VP ≠ VNP</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124995113395060999</link>
+<guid isPermaLink="false">2124995113395060999</guid>
+<pubDate>Mon, 23 Nov 2026 22:34:50 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;An internal research Claude model at Anthropic produced a proof of Valiant’s conjecture, establishing that VP does not equal VNP over every field, with a Lean formalization passing automated checks. Using addition and multiplication gates, any arithmetic circuit computing the matrix permanent over the reals or over fields of zero or odd characteristic requires superpolynomial size, and the same lower bound holds across all fields for the Hamiltonian cycle polynomial. Because algebraic circuits must hold over full fields and their extensions, the bound does not apply to Boolean circuits or settle P versus NP.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX1-8KQbYAATZJB.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/askalphaxiv/status/2124995113395060999&quot;&gt;@askalphaxiv on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

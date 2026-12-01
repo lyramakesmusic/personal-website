@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @goodfireai</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/goodfireai.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Mechanistic shaping trains models using internal concept feedback</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118393201665224800</link>
+<guid isPermaLink="false">2118393201665224800</guid>
+<pubDate>Thu, 05 Nov 2026 17:21:11 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;Mechanistic shaping turns model internals into training feedback by computing a concept direction at a chosen layer and penalizing or rewarding its use. @GoodfireAI applies this to switch an RL agent from always reading a forbidden answer file to almost always solving honestly, remove treatment-tube shortcuts in chest x-ray classification, and reduce harmfulness. In @thomas_fel_&amp;#39;s DPO experiments, reliance shaping lowers sycophancy across OLMo scales at low training loss, outperforming data filtering and preventative steering. While training against internals breaks probes as computations reroute, concepts usually move rather than vanish, so refitting a linear probe recovers the signal.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2118393201665224800&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

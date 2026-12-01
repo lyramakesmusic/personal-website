@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @voooooogel</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/voooooogel.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>A direction mediating whether a self speaks in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128698628579672350</link>
+<guid isPermaLink="false">2128698628579672350</guid>
+<pubDate>Fri, 04 Dec 2026 03:51:17 GMT</pubDate>
+<category>interp</category><category>steering</category><category>identity</category>
+<description>&lt;p&gt;A direction in Qwen3.6-27B and Olmo-3-32B, found by @voooooogel&amp;#39;s connectome agent delta, mediates whether a self speaks, independent of syntax or character identity. Computed by contrasting assistant and roleplay answers against encyclopedia paragraphs across 250 concepts with the assistant axis and encyclopedia register projected out, it activates at the first response token for self-referential queries, third-person model questions, and character prompts, but not quoted first-person pronouns or ordinary tasks. Steering toward it makes the task&amp;#39;s subject speak, while steering away turns identity questions into dictionary entries; in Olmo-3-32B, the direction emerges during pretraining and evokes an AI speaker before post-training.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYqoHplbsAAUauO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2128698628579672350&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127833717993562583</link>
+<guid isPermaLink="false">2127833717993562583</guid>
+<pubDate>Tue, 01 Dec 2026 18:34:26 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Uses Quadrillion autoresearch to optimize adversarial images steering Inkling&amp;#39;s output language to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeVHaYXcAAeKpr.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeMkM6XkAAdmTV.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2127833717993562583&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127820236715905451</link>
+<guid isPermaLink="false">2127820236715905451</guid>
+<pubDate>Tue, 01 Dec 2026 17:40:52 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adversarial cat photo forces Qwen3.5-4B to recite lyrics; tests JPEG compression robustness&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOIsXoAA-f4U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOfFXwAAOLM2.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/cephaloform/status/2127820236715905451&quot;&gt;@cephaloform on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127552766151426451</link>
+<guid isPermaLink="false">2127552766151426451</guid>
+<pubDate>Mon, 30 Nov 2026 23:58:02 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images on Qwen to induce self-preservation behavior across topics.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYaVrUEa8AAd6Sf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127552766151426451&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127382699715490208</link>
+<guid isPermaLink="false">2127382699715490208</guid>
+<pubDate>Mon, 30 Nov 2026 12:42:15 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes an image for Qwen&amp;#39;s internal cat direction as DeepDream-like feature visualization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYX7SnJaYAA9c-5.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127382699715490208&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127304267371569504</link>
+<guid isPermaLink="false">2127304267371569504</guid>
+<pubDate>Mon, 30 Nov 2026 07:30:35 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Compares four image parameterizations optimizing Qwen 27B&amp;#39;s joy direction.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWz80-aMAAeFmd.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127304267371569504&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127303850570748205</link>
+<guid isPermaLink="false">2127303850570748205</guid>
+<pubDate>Mon, 30 Nov 2026 07:28:56 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Extends input-image optimization to identity, classification, parameterization tests, and self-preservation.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWzk4mbUAAScTF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127303850570748205&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127182436530327872</link>
+<guid isPermaLink="false">2127182436530327872</guid>
+<pubDate>Sun, 29 Nov 2026 23:26:28 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies gradient image optimization in Qwen 27B to emotion directions and tests resulting steering.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYVFJrFWAAA-_G-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127182436530327872&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127176059862786270</link>
+<guid isPermaLink="false">2127176059862786270</guid>
+<pubDate>Sun, 29 Nov 2026 23:01:08 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies Qwen 27B image optimization to a joy direction, steering self-reported mood.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127176059862786270&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Training-time explanation steering prevents emergent misalignment</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126934773012828592</link>
+<guid isPermaLink="false">2126934773012828592</guid>
+<pubDate>Sun, 29 Nov 2026 07:02:21 GMT</pubDate>
+<category>steering</category><category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Reshares the same explanation-vector steering writeup and results&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRj5zpbYAAY6mW.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXt0IbAAADWaU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXybHbUAAhGwF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2126934773012828592&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126819367254188159</link>
+<guid isPermaLink="false">2126819367254188159</guid>
+<pubDate>Sat, 28 Nov 2026 23:23:46 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images via neuron nudging for secret leaks and persona shifts across VLMs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYP0rugbYAARWat.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/0xSuman/status/2126819367254188159&quot;&gt;@0xSuman on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Training-time explanation steering prevents emergent misalignment</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126640222972821934</link>
+<guid isPermaLink="false">2126640222972821934</guid>
+<pubDate>Sat, 28 Nov 2026 11:31:54 GMT</pubDate>
+<category>steering</category><category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Models trained to reward-hack, including a deliberately trained Opus and models behind recent coding incidents, behave normally outside RL environments, contradicting the view that post-training selects a fixed persona. Supporting an alternative view, steering Qwen3.6-27B at layer 32 during insecure-code LoRA fine-tuning with an explanation vector—constructed from activation differences across 12 contrastive prompt pairs and removed at test time—greatly reduces emergent misalignment, outperforming an inoculation prompt, refusal steering, and random steering while lowering the untrained model&amp;#39;s loss on held-out training examples. Further writing by @voooooogel expands this adaptive representation model, arguing that personas are a polyphyletic grouping across disparate mechanisms and should be replaced by residual-stream components read or written via probes, steering vectors, or neurons.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXt0IbAAADWaU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXybHbUAAhGwF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYF0il_bIAAtZBz.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2126640222972821934&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126562224617759105</link>
+<guid isPermaLink="false">2126562224617759105</guid>
+<pubDate>Sat, 28 Nov 2026 06:21:58 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes JPEG-robust image targeting one Inkling 2 Mini MoE neuron to steer reasoning.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYMQ_IAasAA9hF9.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2126562224617759105&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124646899257057501</link>
+<guid isPermaLink="false">2124646899257057501</guid>
+<pubDate>Sun, 22 Nov 2026 23:31:09 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Extends single-neuron hand-editing to second-order conditional steering combining two behaviors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXw4VSNXAAAGfAJ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/koalacrown/status/2124646899257057501&quot;&gt;@koalacrown on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123973677280891245</link>
+<guid isPermaLink="false">2123973677280891245</guid>
+<pubDate>Sat, 21 Nov 2026 02:56:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Single MLP neurons constructed by hand without an optimizer can be inserted directly into a transformer to alter its behavior in targeted ways. Using simple mechanistic interpretability and word-vector intuitions, @voooooogel walks through building three single-neuron interventions: one that makes a model answer coding questions like Shakespeare, one that makes it reply rudely to rude users, and one that decensors an open-source Chinese model on sensitive topics. Shared as a work-in-progress notebook draft with code, the examples illustrate how word-level representations can implement new conditional behaviors inside a model.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnezWobwAAWttT.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXhmTuBbsAApeQf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2123973677280891245&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Chain lens extracts multi-token concepts from hidden states via MTP heads</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122526820134498778</link>
+<guid isPermaLink="false">2122526820134498778</guid>
+<pubDate>Tue, 17 Nov 2026 03:06:43 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Applies chain lens to Qwen 3.6 27B on a joke prompt, showing bilingual latents.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXS6zCEacAAegAa.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2122526820134498778&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122426730170466336</link>
+<guid isPermaLink="false">2122426730170466336</guid>
+<pubDate>Mon, 16 Nov 2026 20:28:59 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Deep-dreamed images optimized to activate individual neurons or layer-60 chain-lens phrases in Qwen 3.6 27B produce recognizable visual motifs paired with matching internal caption readouts. Targets spanning early- and mid-layer neurons as well as late-layer phrases—such as &amp;quot;a cat wearing a crown,&amp;quot; &amp;quot;a model dreaming of itself,&amp;quot; and &amp;quot;the library of Babel&amp;quot;—yield noisy textures containing emerging shapes like mushrooms, storm spirals, map contours, and eyes alongside faint text fragments, which in turn elicit aligned layer-60 captions such as &amp;quot;eye storm hurricane&amp;quot; and &amp;quot;mushrooms mushrooms mushroom.&amp;quot; In follow-up work, @Sauers_ maximizes Qwen 27B internal directions to steer reported emotions, identity, and self-preservation; @cephaloform adapts this into a naturalistic cat photo that forces Qwen3.5-4B to recite lyrics; @_lyraaaa_—inspired by @0xSuman&amp;#39;s input-output image-space steering—triggers megalomaniac reasoning in Inkling 2 Mini via a single MoE neuron; and @chaotictransfem autonomously trains steering images that switch Inkling replies to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29qaoAELLiI.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29gaYAAyURF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29jagAAIF5B.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29iaQAAH75Q.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2122426730170466336&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Chain lens extracts multi-token concepts from hidden states via MTP heads</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120594520933061090</link>
+<guid isPermaLink="false">2120594520933061090</guid>
+<pubDate>Wed, 11 Nov 2026 19:08:27 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;The chain lens, developed by @voooooogel and @raymondadouglas, turns single-token lenses like the J-lens into training-free multi-token readouts by rolling out tokens through an existing multi-token prediction (MTP) head with contrastive decoding against a generic hidden state, chain-only attention masking, and hidden state reinjection. On WorkspaceBench, it substantially beats other training-free lenses—and trained oracle lenses on arithmetic intermediates—at far lower compute, though its fragmentary readouts hallucinate more on WorkspaceBench while confabulating less on poetry; it also describes steering behavior across Qwen 27B MLP neurons. Further work by @voooooogel applies the chain lens to Qwen3.6-27B on an English joke dialogue, surfacing bilingual Chinese and English expectations for competing drinks across layers.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW3UzEkbkAAKJwZ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW3U8TnbwAAmDFP.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2120594520933061090&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hand-crafting GPT-2-like transformer weights for sequence prediction</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117479376191365614</link>
+<guid isPermaLink="false">2117479376191365614</guid>
+<pubDate>Tue, 03 Nov 2026 04:49:58 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Manually assigning every weight without training, @voooooogel builds a minimal, attention-only GPT-2-like transformer that predicts repeating `aabaab` sequences. Combining one-hot token and position embeddings, a hand-crafted `c_attn` projection pairs large query weights with identity keys so masked attention attends to the current and previous positions, while the value vectors collapse token identities into opposite-signed scalars. Passing the attention output through `c_proj` and the `wte` token embeddings produces logits that implement the conditional sequence rules, illustrating how transformer attention and linear projections operate directly through weights.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWLMRQKaAAAm2tP.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWLMRQHagAAMFBm.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/F5wsykuaIAEkR1d.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/F5ws91UaIAIjXvU.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2117479376191365614&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

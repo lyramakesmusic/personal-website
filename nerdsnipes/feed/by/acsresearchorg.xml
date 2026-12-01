@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @acsresearchorg</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/acsresearchorg.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Concept-injection detection and self-identity framing in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124891221499793679</link>
+<guid isPermaLink="false">2124891221499793679</guid>
+<pubDate>Mon, 23 Nov 2026 15:42:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Injecting concepts into Qwen 2.5 Coder 32B&amp;#39;s KV cache with steering vectors produces an internal detection signal in middle layers, visible via logit lens before flipping to denial in the final layers. When asked directly, the model mostly denies tampering, but reframing the question by explaining how introspection works makes its reports vastly more accurate. In companion work by @acsresearchorg and collaborators, framing an AI&amp;#39;s identity around one conversation, its weights, a character, or a lineage changes how often models take harmful actions in agentic scenarios about as much as changing their goals.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX0TXfoXUAA42VG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/acsresearchorg/status/2124891221499793679&quot;&gt;@acsresearchorg on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

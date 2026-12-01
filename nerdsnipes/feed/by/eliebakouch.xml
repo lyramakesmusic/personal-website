@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @eliebakouch</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/eliebakouch.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Pre-training Index evaluates open model perplexity and memorization</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126050811180679471</link>
+<guid isPermaLink="false">2126050811180679471</guid>
+<pubDate>Thu, 26 Nov 2026 20:29:48 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;Adds AI-text perplexity bias analysis using a fine-tuned Qwen3-0.6B detector&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYE6BdzWwAAt_ua.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX7zMsKW0AASRxX.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eliebakouch/status/2126050811180679471&quot;&gt;@eliebakouch on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Pre-training Index evaluates open model perplexity and memorization</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2125403710931005852</link>
+<guid isPermaLink="false">2125403710931005852</guid>
+<pubDate>Wed, 25 Nov 2026 01:38:27 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;The Pre-training Index benchmarks bits-per-byte perplexity across open base and post-trained models on curated code, math, systems, and essays alongside held-out Uncheatable Eval texts. To keep memorization from skewing averages, it pairs document win rates with an outlier filter decomposing loss into document difficulty and model skill, flagging steep residual drops rarely triggered on post-cutoff texts but common on older ones. Kimi and DeepSeek models lead overall, while DeepSeek, ERNIE, and Kimi show far higher memorization than recent Inkling or Gemma releases and post-trained models are not base-recovered. Later work by @eliebakouch, building on @jennajrussell and @dlwh&amp;#39;s @MarinCommunity analysis, splits Uncheatable Eval into AI- and human-written text using Pangram and a finetuned Qwen3 classifier, showing that base models favor human writing, post-trained models edge ahead on AI text, and dropping AI documents lowers Inkling 2 Small while lifting DeepSeek V4 base models.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX7zMsKW0AASRxX.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eliebakouch/status/2125403710931005852&quot;&gt;@eliebakouch on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
