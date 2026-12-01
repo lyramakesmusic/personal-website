@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: multimodal</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/multimodal.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130525738457833697</link>
+<guid isPermaLink="false">2130525738457833697</guid>
+<pubDate>Wed, 09 Dec 2026 04:51:33 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adds circle-of-fifths key subspace findings and 86.8-degree beat clock measurements in MRT3.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/jesseengel/status/2130525738457833697&quot;&gt;@jesseengel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130345374305165401</link>
+<guid isPermaLink="false">2130345374305165401</guid>
+<pubDate>Tue, 08 Dec 2026 16:54:51 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Magenta RealTime 3 is an open-weights, full-duplex audio-to-audio model for live musical accompaniment, processing incoming audio continuously and predicting eight frames ahead via causal cross-attention and self-attention to stay in sync. Steered by text or audio style prompts and instrument role selection across drums, bass, or other parts, the model adapts to live performers such as violinist Charles Yang. Mechanistic interpretability reveals two internal clocks oscillating on nearly orthogonal residual-stream planes to track input and output timing independently, with the output clock halving its tempo during half-time drumming. Further work by @jesseengel shows that encoder cross-attention and decoder self-attention separately drive these input and output clock planes—enabling zero-shot streaming beat tracking—and uncovers an emergent circle-of-fifths key plane in encoder layer 10.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoogleMagenta/status/2130345374305165401&quot;&gt;@GoogleMagenta on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Browser extension scoring webpage images via a fruit fly courtship connectome</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2129964482721976389</link>
+<guid isPermaLink="false">2129964482721976389</guid>
+<pubDate>Mon, 07 Dec 2026 15:41:20 GMT</pubDate>
+<category>multimodal</category><category>weird behavior</category>
+<description>&lt;p&gt;The fly-o-meter browser extension adapts the idea of the Pangram AI-detection extension to instead show how aroused a webpage image makes a fruit fly. Built by @eriskiiii and released on GitHub, the tool feeds every image on a webpage to the Google/Janelia MaleCNS v1.0 Drosophila visual-to-courtship connectome—comprising 60,311 neurons and 1.91 million synapses—and marks the images that arouse the fly.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2129964482721976389&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Qwen4-35B-A3B open-weight multimodal MoE with 1M-token context</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128672205282435077</link>
+<guid isPermaLink="false">2128672205282435077</guid>
+<pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
+<category>multimodal</category><category>evals</category>
+<description>&lt;p&gt;Qwen4-35B-A3B is an open-weight native multimodal mixture-of-experts model from @Alibaba_Qwen with 35B total parameters, 3B activated, and a 1M-token native context window, designed to run on a single GPU when quantized. Across software engineering, terminal and professional agent, healthcare, chart, and video benchmarks, it broadly outperforms the dense Qwen3.8-27B and Inkling2 Mini, with the widest gains on terminal and agentic coding tasks. Despite being much smaller than Qwen3.8-Flash-Next, it beats or stays competitive with it on most suites, trailing mainly on FrontierCode-AA and graduate-level reasoning, enabling practical long-document and enterprise agent deployment.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYqQBgwa8AAy9KG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Alibaba_Qwen/status/2128672205282435077&quot;&gt;@Alibaba_Qwen on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Simulated optics with Apple Depth Pro 2 and a 16-black-hole lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128229843380646038</link>
+<guid isPermaLink="false">2128229843380646038</guid>
+<pubDate>Wed, 02 Dec 2026 20:48:29 GMT</pubDate>
+<category>multimodal</category>
+<description>&lt;p&gt;Combining monocular depth estimation from Apple Depth Pro 2 with simulated optics allows synthetic shallow depth-of-field rendering on smartphone photos as well as physically impossible lens designs. Using this setup, @eriskiiii models a glass-free gravitational lens consisting of 16 Schwarzschild black holes arranged as a Scherzer-Krivanek quadruplet around an aperture stop. Ray-tracing plots show the black hole rings bending on-axis, mid-field, and corner rays to focus across a flat virtual sensor plane. In the depth-guided smartphone renders, selective focus separates foreground subjects from blurred backgrounds, though color processing and resolution remain rough.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9u03WoAIFIbu.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9vr8WEAARkZt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9wnwW0AAZTnm.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYhWAMhWkAAaL4M.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2128229843380646038&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127833717993562583</link>
+<guid isPermaLink="false">2127833717993562583</guid>
+<pubDate>Tue, 01 Dec 2026 18:34:26 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Uses Quadrillion autoresearch to optimize adversarial images steering Inkling&amp;#39;s output language to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeVHaYXcAAeKpr.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeMkM6XkAAdmTV.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2127833717993562583&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127820236715905451</link>
+<guid isPermaLink="false">2127820236715905451</guid>
+<pubDate>Tue, 01 Dec 2026 17:40:52 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adversarial cat photo forces Qwen3.5-4B to recite lyrics; tests JPEG compression robustness&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOIsXoAA-f4U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOfFXwAAOLM2.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/cephaloform/status/2127820236715905451&quot;&gt;@cephaloform on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127552766151426451</link>
+<guid isPermaLink="false">2127552766151426451</guid>
+<pubDate>Mon, 30 Nov 2026 23:58:02 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images on Qwen to induce self-preservation behavior across topics.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYaVrUEa8AAd6Sf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127552766151426451&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127382699715490208</link>
+<guid isPermaLink="false">2127382699715490208</guid>
+<pubDate>Mon, 30 Nov 2026 12:42:15 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes an image for Qwen&amp;#39;s internal cat direction as DeepDream-like feature visualization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYX7SnJaYAA9c-5.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127382699715490208&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127304267371569504</link>
+<guid isPermaLink="false">2127304267371569504</guid>
+<pubDate>Mon, 30 Nov 2026 07:30:35 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Compares four image parameterizations optimizing Qwen 27B&amp;#39;s joy direction.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWz80-aMAAeFmd.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127304267371569504&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127303850570748205</link>
+<guid isPermaLink="false">2127303850570748205</guid>
+<pubDate>Mon, 30 Nov 2026 07:28:56 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Extends input-image optimization to identity, classification, parameterization tests, and self-preservation.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWzk4mbUAAScTF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127303850570748205&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127182436530327872</link>
+<guid isPermaLink="false">2127182436530327872</guid>
+<pubDate>Sun, 29 Nov 2026 23:26:28 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies gradient image optimization in Qwen 27B to emotion directions and tests resulting steering.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYVFJrFWAAA-_G-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127182436530327872&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127176059862786270</link>
+<guid isPermaLink="false">2127176059862786270</guid>
+<pubDate>Sun, 29 Nov 2026 23:01:08 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies Qwen 27B image optimization to a joy direction, steering self-reported mood.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127176059862786270&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126819367254188159</link>
+<guid isPermaLink="false">2126819367254188159</guid>
+<pubDate>Sat, 28 Nov 2026 23:23:46 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images via neuron nudging for secret leaks and persona shifts across VLMs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYP0rugbYAARWat.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/0xSuman/status/2126819367254188159&quot;&gt;@0xSuman on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126562224617759105</link>
+<guid isPermaLink="false">2126562224617759105</guid>
+<pubDate>Sat, 28 Nov 2026 06:21:58 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes JPEG-robust image targeting one Inkling 2 Mini MoE neuron to steer reasoning.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYMQ_IAasAA9hF9.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2126562224617759105&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Numeric style-reference adapter for Krea 2</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124743646176268382</link>
+<guid isPermaLink="false">2124743646176268382</guid>
+<pubDate>Mon, 23 Nov 2026 05:55:35 GMT</pubDate>
+<category>fine-tuning</category><category>multimodal</category>
+<description>&lt;p&gt;An adapter released by @_lyraaaa_ adds Midjourney-like numeric style-reference codes directly to Krea 2, packaged with a ComfyUI node and custom inference code. Across grids of diverse prompts—including portraits, a coastal lighthouse, a cafe reader, and an astronaut on horseback—individual integer codes apply consistent aesthetics ranging from pop-art palettes and ink splatters to flat geometric vectors, stippling, and line art, while unprompted generations surface each code&amp;#39;s native motif. Exposed through model-level code, strength, and loosen controls, the adapter steers Krea 2&amp;#39;s visual style across unrelated subjects without reference images or text style descriptors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXyVu3TaYAAhd7z.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA5GZbUAAVzGa.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA6PdaoAEXBc7.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA7Sva4AACzZi.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2124743646176268382&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>More looping passes aid long-context tasks but not knowledge benchmarks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123873363605201085</link>
+<guid isPermaLink="false">2123873363605201085</guid>
+<pubDate>Fri, 20 Nov 2026 20:17:24 GMT</pubDate>
+<category>evals</category><category>multimodal</category>
+<description>&lt;p&gt;Alongside Inkling 2 Mini, a compact fixed-loop transformer from @thinkymachines small enough for a laptop yet capable of agentic work and stronger than Inkling 1.0 in almost every way at a tiny fraction of its size, @ziqiao_ma and colleagues released TML-d24-varloop-research, a variable-looped model that removes the fixed pass limit. Evaluating it across different numbers of looping passes showed that extra passes improve performance on long-context benchmarks such as GraphWalks BFS and MRCR v2, whereas knowledge-intensive benchmarks including AA-Omniscience, SimpleQA Verified, SimpleVQA, and WorldVQA do not benefit from additional loops.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/ziqiao_ma/status/2123873363605201085&quot;&gt;@ziqiao_ma on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122426730170466336</link>
+<guid isPermaLink="false">2122426730170466336</guid>
+<pubDate>Mon, 16 Nov 2026 20:28:59 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Deep-dreamed images optimized to activate individual neurons or layer-60 chain-lens phrases in Qwen 3.6 27B produce recognizable visual motifs paired with matching internal caption readouts. Targets spanning early- and mid-layer neurons as well as late-layer phrases—such as &amp;quot;a cat wearing a crown,&amp;quot; &amp;quot;a model dreaming of itself,&amp;quot; and &amp;quot;the library of Babel&amp;quot;—yield noisy textures containing emerging shapes like mushrooms, storm spirals, map contours, and eyes alongside faint text fragments, which in turn elicit aligned layer-60 captions such as &amp;quot;eye storm hurricane&amp;quot; and &amp;quot;mushrooms mushrooms mushroom.&amp;quot; In follow-up work, @Sauers_ maximizes Qwen 27B internal directions to steer reported emotions, identity, and self-preservation; @cephaloform adapts this into a naturalistic cat photo that forces Qwen3.5-4B to recite lyrics; @_lyraaaa_—inspired by @0xSuman&amp;#39;s input-output image-space steering—triggers megalomaniac reasoning in Inkling 2 Mini via a single MoE neuron; and @chaotictransfem autonomously trains steering images that switch Inkling replies to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29qaoAELLiI.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29gaYAAyURF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29jagAAIF5B.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29iaQAAH75Q.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2122426730170466336&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Pangram isolates AI-generated regions in a photographed screen composite</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121286789176451331</link>
+<guid isPermaLink="false">2121286789176451331</guid>
+<pubDate>Fri, 13 Nov 2026 16:59:16 GMT</pubDate>
+<category>evals</category><category>multimodal</category>
+<description>&lt;p&gt;Testing Pangram&amp;#39;s AI image detector on a nested composite, @goodside generated an AI living room, inserted a real photograph of a car into a wall frame in Photoshop, displayed the edit on a laptop, and took a real photo of the screen. Pangram&amp;#39;s heatmap cleanly separates the mixed sources despite screen re-capture: it assigns strong AI signal to the living room interior and boxes it as AI, while keeping both the surrounding laptop and the embedded car photo in the no-signal range. This shows the detector retains localized provenance signals through splicing and physical re-photography.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBTF3JW4AALISA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXBTF3KWUAAnxpd.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/goodside/status/2121286789176451331&quot;&gt;@goodside on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @maxsloef</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/maxsloef.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Sparse Rewiring matches full finetuning by updating only neuron triggers</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120545170873823742</link>
+<guid isPermaLink="false">2120545170873823742</guid>
+<pubDate>Wed, 11 Nov 2026 15:52:21 GMT</pubDate>
+<category>fine-tuning</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Sparse Rewiring by @maxsloef matches full supervised finetuning for an owl persona in Qwen3-8B while modifying a tiny fraction of its neurons. Freezing all other weights and applying an L0 penalty to gate and up vectors forces training to learn new firing triggers without altering neuron outputs. Keeping downstream effects intact makes the edits readable in terms of the base model: the top neuron is Qwen&amp;#39;s native owl detector rewired to fire before every reply, and Neuron Lens labels from @_a9lim and @treetowntree link most rewired neurons to persona concepts like animals and night imagery, though some remain unexplained.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW2uEr1bYAEpxzU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/maxsloef/status/2120545170873823742&quot;&gt;@maxsloef on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

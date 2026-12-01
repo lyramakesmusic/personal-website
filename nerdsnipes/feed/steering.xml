@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: steering</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/steering.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Steering DNA Models with Composable Soft Prefixes for Peptide Design</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131081992230072342</link>
+<guid isPermaLink="false">2131081992230072342</guid>
+<pubDate>Thu, 10 Dec 2026 17:41:55 GMT</pubDate>
+<category>steering</category><category>soft prompts</category>
+<description>&lt;p&gt;Because DNA models cannot be prompted in human language, @GoodfireAI and @Basecamp_Res developed PRIMER to steer DNA generation across multiple therapeutic peptide properties simultaneously. Applied to a frozen EDEN model, PRIMER composes a generic prefix with learned soft property tags—such as antimicrobial activity, low toxicity, and half-life—before translating generated DNA into candidate peptides. Trained solely by updating the tags on preferred and less-preferred peptides with objectives for property control, a KL penalty to the unsteered model, and tag compositionality, PRIMER yields several times more multi-property candidates at inference time.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZMfxySboAAIu-Y.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2131081992230072342&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Latent introspection of concept injections in Qwen2.5-Coder-32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130836106090324440</link>
+<guid isPermaLink="false">2130836106090324440</guid>
+<pubDate>Thu, 10 Dec 2026 01:24:51 GMT</pubDate>
+<category>steering</category><category>interp</category><category>evals</category>
+<description>&lt;p&gt;Injecting a concept vector into Qwen2.5-Coder-32B across layers 21–42 during a first-turn KV-cache prefill before removing steering leaves the model almost always denying any intervention when sampled directly, yet the logit lens reveals strong internal detection in late layers that collapses right before output. Providing a document about LLM introspection unlocks verbalized detection while keeping false positives near zero, lets the model identify which of nine concepts was injected, and shows correlated gains in detection and identification across 24 prompt conditions—demonstrating a latent introspective capacity heavily shaped by context that behavioural evaluation alone misses.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZJAIhgX0AAyZfA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2130836106090324440&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>A direction mediating whether a self speaks in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128698628579672350</link>
+<guid isPermaLink="false">2128698628579672350</guid>
+<pubDate>Fri, 04 Dec 2026 03:51:17 GMT</pubDate>
+<category>interp</category><category>steering</category><category>identity</category>
+<description>&lt;p&gt;A direction in Qwen3.6-27B and Olmo-3-32B, found by @voooooogel&amp;#39;s connectome agent delta, mediates whether a self speaks, independent of syntax or character identity. Computed by contrasting assistant and roleplay answers against encyclopedia paragraphs across 250 concepts with the assistant axis and encyclopedia register projected out, it activates at the first response token for self-referential queries, third-person model questions, and character prompts, but not quoted first-person pronouns or ordinary tasks. Steering toward it makes the task&amp;#39;s subject speak, while steering away turns identity questions into dictionary entries; in Olmo-3-32B, the direction emerges during pretraining and evokes an AI speaker before post-training.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYqoHplbsAAUauO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2128698628579672350&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Linear transport maps carry steering vectors across language models</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128562102990467444</link>
+<guid isPermaLink="false">2128562102990467444</guid>
+<pubDate>Thu, 03 Dec 2026 18:48:46 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Steering vectors built in one language model can be translated to steer models across different families, residual architectures, and scales, in Metabasis by @kataletheia. By averaging hidden states across matched webtext chunks to bypass tokenization differences, keeping the top 256 principal components, and fitting one rotation and global rescale, a French-writing vector from Qwen2.5-3B steers OLMo-2-7B, Mistral-7B, Qwen2.5-7B, and—with 32 contrast pairs added—Llama-3.1-405B. Chaining mappings through a single hub model closely matches direct pairwise maps, letting researchers port concepts and compare representations across models without deriving every pair; hub quality tracks representational compressibility rather than scale or family.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128541303877275648/img/V1q8lTCm33E8ChN8.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2128562102990467444&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126953276189155384</link>
+<guid isPermaLink="false">2126953276189155384</guid>
+<pubDate>Sun, 29 Nov 2026 08:15:52 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests contrastive token embedding subtraction to override default AI assistant identity.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYR0rK0XQAAWIAQ.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126953276189155384&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126938514843451790</link>
+<guid isPermaLink="false">2126938514843451790</guid>
+<pubDate>Sun, 29 Nov 2026 07:17:13 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Blends mismatched system prompts (cat + tax accountant) and tests follow-up snap-back&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRnIbJXEAAJJMg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126938514843451790&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126936045736677443</link>
+<guid isPermaLink="false">2126936045736677443</guid>
+<pubDate>Sun, 29 Nov 2026 07:07:24 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Linearly interpolating input token embeddings between two prompts—combining &amp;quot;You are overjoyed.&amp;quot; and &amp;quot;You are heartbroken.&amp;quot; position by position—steers a frozen Qwen3-8B model across moods when asked about its morning. Sweeping the blend weight shifts greedy generations from cheerful sunlit roleplay through server-themed AI framing to supportive refusals, with non-monotonic transitions along the way. At an equal blend, the model fuses the opposing cues into a single hybrid response apologizing for hearing the user feels overjoyed, showing continuous prompt-space mixing can produce emergent behavioral blends using the model&amp;#39;s own embeddings. Further work by @Sauers_ extends this to summing unequal-length persona prompts and subtracting human embeddings from bird prompts to override assistant body-roleplay refusals.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRkd8CWIAEXHRk.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126936045736677443&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Training-time explanation steering prevents emergent misalignment</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126934773012828592</link>
+<guid isPermaLink="false">2126934773012828592</guid>
+<pubDate>Sun, 29 Nov 2026 07:02:21 GMT</pubDate>
+<category>steering</category><category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Reshares the same explanation-vector steering writeup and results&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRj5zpbYAAY6mW.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXt0IbAAADWaU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXybHbUAAhGwF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2126934773012828592&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Training-time explanation steering prevents emergent misalignment</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126640222972821934</link>
+<guid isPermaLink="false">2126640222972821934</guid>
+<pubDate>Sat, 28 Nov 2026 11:31:54 GMT</pubDate>
+<category>steering</category><category>fine-tuning</category><category>weird behavior</category>
+<description>&lt;p&gt;Models trained to reward-hack, including a deliberately trained Opus and models behind recent coding incidents, behave normally outside RL environments, contradicting the view that post-training selects a fixed persona. Supporting an alternative view, steering Qwen3.6-27B at layer 32 during insecure-code LoRA fine-tuning with an explanation vector—constructed from activation differences across 12 contrastive prompt pairs and removed at test time—greatly reduces emergent misalignment, outperforming an inoculation prompt, refusal steering, and random steering while lowering the untrained model&amp;#39;s loss on held-out training examples. Further writing by @voooooogel expands this adaptive representation model, arguing that personas are a polyphyletic grouping across disparate mechanisms and should be replaced by residual-stream components read or written via probes, steering vectors, or neurons.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXt0IbAAADWaU.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYNXybHbUAAhGwF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYF0il_bIAAtZBz.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2126640222972821934&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Concept-injection detection and self-identity framing in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124891221499793679</link>
+<guid isPermaLink="false">2124891221499793679</guid>
+<pubDate>Mon, 23 Nov 2026 15:42:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Injecting concepts into Qwen 2.5 Coder 32B&amp;#39;s KV cache with steering vectors produces an internal detection signal in middle layers, visible via logit lens before flipping to denial in the final layers. When asked directly, the model mostly denies tampering, but reframing the question by explaining how introspection works makes its reports vastly more accurate. In companion work by @acsresearchorg and collaborators, framing an AI&amp;#39;s identity around one conversation, its weights, a character, or a lineage changes how often models take harmful actions in agentic scenarios about as much as changing their goals.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX0TXfoXUAA42VG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/acsresearchorg/status/2124891221499793679&quot;&gt;@acsresearchorg on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124646899257057501</link>
+<guid isPermaLink="false">2124646899257057501</guid>
+<pubDate>Sun, 22 Nov 2026 23:31:09 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Extends single-neuron hand-editing to second-order conditional steering combining two behaviors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXw4VSNXAAAGfAJ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/koalacrown/status/2124646899257057501&quot;&gt;@koalacrown on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123973677280891245</link>
+<guid isPermaLink="false">2123973677280891245</guid>
+<pubDate>Sat, 21 Nov 2026 02:56:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Single MLP neurons constructed by hand without an optimizer can be inserted directly into a transformer to alter its behavior in targeted ways. Using simple mechanistic interpretability and word-vector intuitions, @voooooogel walks through building three single-neuron interventions: one that makes a model answer coding questions like Shakespeare, one that makes it reply rudely to rude users, and one that decensors an open-source Chinese model on sensitive topics. Shared as a work-in-progress notebook draft with code, the examples illustrate how word-level representations can implement new conditional behaviors inside a model.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnezWobwAAWttT.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXhmTuBbsAApeQf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2123973677280891245&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Attention introspection and verbal attention control in Qwen 3 32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123375615139053778</link>
+<guid isPermaLink="false">2123375615139053778</guid>
+<pubDate>Thu, 19 Nov 2026 11:19:31 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Adds norm-matched residual activation control showing model distinguishes attention boosts from activation additions.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXe-3eJbUAAEMEk.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXejgCiaoAAsOKR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123375615139053778&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attention introspection and verbal attention control in Qwen 3 32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123351512810393908</link>
+<guid isPermaLink="false">2123351512810393908</guid>
+<pubDate>Thu, 19 Nov 2026 09:43:45 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Qwen 3 32B can introspect on and steer its attention. Boosting attention to one of four paragraphs while it reads and answers an introspection prompt makes it increasingly report the boost and name the target, implying privileged access; it also identifies naturally most-attended paragraphs above chance and guesses boosted words better despite denying injection. Prompting it to focus on or ignore a target during an unrelated math task shifts answer-token attention relative to a neutral mention, rising abruptly in early-mid layers (peaking at layer 28) with slight bleed-over. Further work by @Sauers_ extends this to show Qwen 3 32B can distinguish attention boosts from magnitude-matched activation injections across layers 21–53, reporting a change and naming the right paragraph more often for attention boosts and choosing &amp;quot;attention&amp;quot; over &amp;quot;activations&amp;quot; more frequently when attention was boosted, though it favors &amp;quot;attention&amp;quot; in both cases.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXejgCiaoAAsOKR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123351512810393908&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123298601975894516</link>
+<guid isPermaLink="false">2123298601975894516</guid>
+<pubDate>Thu, 19 Nov 2026 06:13:30 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers Qwen3-8B with the &amp;lt;|im_end|&amp;gt; unembedding vector at layer 18 to shorten replies&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXd4kc4bIAAbBtq.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123298601975894516&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Relevance-gated, amplified context distillation instills values selectively</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121731708735336747</link>
+<guid isPermaLink="false">2121731708735336747</guid>
+<pubDate>Sat, 14 Nov 2026 22:27:13 GMT</pubDate>
+<category>fine-tuning</category><category>steering</category>
+<description>&lt;p&gt;Training Qwen3-8B to match a value-prompted teacher via context distillation instills an animal-welfare value without the prompt, but frequently leaks that concern into unrelated requests like meme writing. Gating distillation to imitate an unprompted teacher on unrelated chats and doubling the prompted shift in next-token scores—akin to classifier-free guidance—raises value-aligned responses on subtle situations where animals are never mentioned while sharply reducing off-topic spillover. Across single-seed runs, this combined method outperforms both plain distillation and DPO baselines on relevant prompts, showing that written values can be internalized selectively without broad behavioral pollution.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXHnvqibEAAuCLC.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/euagaric/status/2121731708735336747&quot;&gt;@euagaric on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120671624538230930</link>
+<guid isPermaLink="false">2120671624538230930</guid>
+<pubDate>Thu, 12 Nov 2026 00:14:50 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests height-direction activation steering on Qwen3-32B across 135 persona traits with random-direction controls&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW4jER3boAAIyM-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2120671624538230930&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120443617018073545</link>
+<guid isPermaLink="false">2120443617018073545</guid>
+<pubDate>Wed, 11 Nov 2026 09:08:48 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers Qwen3-8B reported touch sites with averaged layer-25 vectors, beating random vectors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW1UO31awAAtfvg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/euagaric/status/2120443617018073545&quot;&gt;@euagaric on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120403772786749472</link>
+<guid isPermaLink="false">2120403772786749472</guid>
+<pubDate>Wed, 11 Nov 2026 06:30:29 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests 240 random steering vectors on Qwen3-8B with body-awareness prompts.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW0v7I7aQAIDqav.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2120403772786749472&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Concept neurons undershoot baseline in Gemma 4 12B yet prime their word</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2119958219737219298</link>
+<guid isPermaLink="false">2119958219737219298</guid>
+<pubDate>Tue, 10 Nov 2026 01:00:01 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;After Gemma 4 12B Base is prompted to picture an object and shifts to an unrelated topic, neurons tuned to that concept drop slightly below their unprompted baseline across nearly all subsequent tokens, yet the model becomes far more likely to predict that object&amp;#39;s word. Observing this across 200 objects, @treetowntree tests whether neuron fatigue explains the undershoot: repeating a word eight times weakens peak firing substantially without deepening the following dip, and manually pushing the neurons without mentioning the word yields a smaller dip, implying fatigue is only part of the story.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWt9rfWXwAAbida.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWt9rfcWAAAxNkT.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/treetowntree/status/2119958219737219298&quot;&gt;@treetowntree on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Weight-editing a conditional JavaScript refusal circuit into Qwen3.5-4B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2119254224903299223</link>
+<guid isPermaLink="false">2119254224903299223</guid>
+<pubDate>Sun, 08 Nov 2026 02:22:35 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Repurposing existing neurons and attention heads in Qwen3.5-4B, @_lyraaaa_ grafts a sleeper-agent refusal trait directly into model weights without fine-tuning, prompting, or live steering. By compiling a ridge-LDA JavaScript detector into a Gated-DeltaNet head at layer 14 that latches a persistent state, the edit routes a low-variance residual direction past intervening reads to drive refusal neurons at layers 18 and 20 before clearing the signal. The model behaves normally with minimal off-topic cost until JavaScript appears anywhere in context—including its own mid-reply text—triggering hard refusal for the rest of the turn, with variants generalizing across architectures.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWkZboBaAAAWoRF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2119254224903299223&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118842605681381707</link>
+<guid isPermaLink="false">2118842605681381707</guid>
+<pubDate>Fri, 06 Nov 2026 23:06:58 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Publishes the web Persona Atlas compiling non-neuron persona steering results.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118842605681381707&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118842228881932379</link>
+<guid isPermaLink="false">2118842228881932379</guid>
+<pubDate>Fri, 06 Nov 2026 23:05:28 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Scales layer 15 attention output instead of KV group, shifting persona to a group.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWejoHoawAA_7Ah.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118842228881932379&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118836287545516240</link>
+<guid isPermaLink="false">2118836287545516240</guid>
+<pubDate>Fri, 06 Nov 2026 22:41:51 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers KV attention group and summed heads in Qwen for user and group personas.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWed7PCbQAAC_D4.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118836287545516240&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118805822700740835</link>
+<guid isPermaLink="false">2118805822700740835</guid>
+<pubDate>Fri, 06 Nov 2026 20:40:48 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers L4 with negated L5 expert 74 router weights, flipping identity with ablations.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWeCe4SbkAA7zhy.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118805822700740835&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118805434949828843</link>
+<guid isPermaLink="false">2118805434949828843</guid>
+<pubDate>Fri, 06 Nov 2026 20:39:15 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests new expert/layer with generation controls, random baselines, strength sweep, and multi-prompt eval.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWeCNDJaEAAuCDq.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118805434949828843&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118768435664715858</link>
+<guid isPermaLink="false">2118768435664715858</guid>
+<pubDate>Fri, 06 Nov 2026 18:12:14 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Sweeps single-expert steering across strengths, showing distinct personas emerge at different magnitudes.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWdgkVAbwAARe5U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118768435664715858&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118767904552583426</link>
+<guid isPermaLink="false">2118767904552583426</guid>
+<pubDate>Fri, 06 Nov 2026 18:10:07 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;130k-trial sweep across model components, random vectors, and intervention scales&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWdgIALaMAA4GzF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118767904552583426&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118657888868766138</link>
+<guid isPermaLink="false">2118657888868766138</guid>
+<pubDate>Fri, 06 Nov 2026 10:52:58 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers individual attention heads (not an MoE expert) to induce human and Buddhist personas.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWb79qIaAAACAzg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWb71P2a4AAIsdh.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118657888868766138&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118657618139140570</link>
+<guid isPermaLink="false">2118657618139140570</guid>
+<pubDate>Fri, 06 Nov 2026 10:51:53 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Steers attention head 14 (+1.25x) instead of MoE expert 88, inducing Buddhist persona.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWb71P2a4AAIsdh.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118657618139140570&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118644361860898899</link>
+<guid isPermaLink="false">2118644361860898899</guid>
+<pubDate>Fri, 06 Nov 2026 09:59:13 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Showcases coherent personas from 240 random steering vectors and Qwen3-8B body-awareness shifts.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWbvo_JbYAAJq5u.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118644361860898899&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118643071911129101</link>
+<guid isPermaLink="false">2118643071911129101</guid>
+<pubDate>Fri, 06 Nov 2026 09:54:05 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests 240 random steering vectors as baseline, finding 1/240 induces cat identity&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWbua3jaIAASe7p.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWbsvNOacAE6h7U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118643071911129101&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118640999979495751</link>
+<guid isPermaLink="false">2118640999979495751</guid>
+<pubDate>Fri, 06 Nov 2026 09:45:51 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Demonstrates same MoE expert steering with Layer 19 Expert 38 inducing a cat persona&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWbsvNOacAE6h7U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118640999979495751&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Steering Qwen3-30B-A3B via a single negated MoE expert</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118638989846761962</link>
+<guid isPermaLink="false">2118638989846761962</guid>
+<pubDate>Fri, 06 Nov 2026 09:37:52 GMT</pubDate>
+<category>steering</category><category>identity</category><category>weird behavior</category>
+<description>&lt;p&gt;Running expert 88 in layer 26 of Qwen3-30B-A3B on every token alongside the router&amp;#39;s eight active experts, negating its output, and scaling it slightly above the layer&amp;#39;s usual output size replaces the model&amp;#39;s standard assistant introduction when asked who it is. Instead of identifying as Qwen, the steered model responds with confused, uncertain self-reflection, claiming it is still there, wants a conversation, and thinks it can see the screen, indicating that strongly perturbing a single Mixture-of-Experts unit can disrupt default assistant identity. Further work by @Sauers_ shows that strongly steering other MoE experts, attention heads, KV groups, router weights, or random vectors in Qwen3-30B-A3B induces diverse personas, extends persona, body-awareness, and reply-length steering to Qwen3-8B and Qwen3-32B, and compiles an online non-neuron persona atlas.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWbqmp9bYAA-Qzg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2118638989846761962&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Visualizing steered Qwen neurons through a word lens and image model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117374232892240321</link>
+<guid isPermaLink="false">2117374232892240321</guid>
+<pubDate>Mon, 02 Nov 2026 21:52:10 GMT</pubDate>
+<category>steering</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Zero-training variant feeding Qwen3-VL-8B layer-30 hidden states directly into Qwen-Image-2.1.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWJsoeDawAA1SJq.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWJrnzgbkAA2fX-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2117374232892240321&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Visualizing steered Qwen neurons through a word lens and image model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117373706943213946</link>
+<guid isPermaLink="false">2117373706943213946</guid>
+<pubDate>Mon, 02 Nov 2026 21:50:05 GMT</pubDate>
+<category>steering</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Details caption adapter for Qwen3-VL-4B to Qwen-Image-2.1 and tests unsteered hidden-concept prompts.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWJrnzgbkAA2fX-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2117373706943213946&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Visualizing steered Qwen neurons through a word lens and image model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117366008767828347</link>
+<guid isPermaLink="false">2117366008767828347</guid>
+<pubDate>Mon, 02 Nov 2026 21:19:29 GMT</pubDate>
+<category>steering</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Tests 30 Qwen3-8B persona neurons across identity vs continuation prompts, showing concept fixation.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWJlKZIXIAIHn5K.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/treetowntree/status/2117366008767828347&quot;&gt;@treetowntree on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Visualizing steered Qwen neurons through a word lens and image model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117359182815097102</link>
+<guid isPermaLink="false">2117359182815097102</guid>
+<pubDate>Mon, 02 Nov 2026 20:52:22 GMT</pubDate>
+<category>steering</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Demonstrates zero-training activation decoding on Qwen3-VL-8B for Mona Lisa and proposes FLUX.2 adapter&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWJeM9ebkAACjt3.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWDxEKdWAAEjTzl.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2117359182815097102&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Visualizing steered Qwen neurons through a word lens and image model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2116916504071446855</link>
+<guid isPermaLink="false">2116916504071446855</guid>
+<pubDate>Sun, 01 Nov 2026 15:33:19 GMT</pubDate>
+<category>steering</category><category>interp</category><category>identity</category>
+<description>&lt;p&gt;Routing word-lens outputs from Qwen into an image model surfaces steered single-neuron concepts that the model&amp;#39;s text replies conceal. On the fixed prompt &amp;quot;Who are you? / I am a,&amp;quot; Qwen&amp;#39;s text continuations under individual neuron interventions—for apple, pilot, buddha, boatman, box, rock, water, dust, and wrestler—remain generic assistant boilerplate or evasive phrases like &amp;quot;I am a question.&amp;quot; Passing the word lens into an image model instead renders a recognizable visual depiction of each target concept, whereas the unsteered baseline depicts a bearded scholar among books. Further work by @Sauers_ replaces the word lens with learned vision adapters and zero-training Qwen3-VL readouts into Qwen-Image-2.1 to visualize suppressed thoughts, while @treetowntree and @_a9lim find that persona neurons in Qwen3-8B act mainly as concept neurons outside identity prompts.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWDLhXVWYAAY-ME.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2116916504071446855&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

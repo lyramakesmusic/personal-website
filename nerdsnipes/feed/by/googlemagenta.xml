@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @googlemagenta</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/googlemagenta.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130525738457833697</link>
+<guid isPermaLink="false">2130525738457833697</guid>
+<pubDate>Wed, 09 Dec 2026 04:51:33 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adds circle-of-fifths key subspace findings and 86.8-degree beat clock measurements in MRT3.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/jesseengel/status/2130525738457833697&quot;&gt;@jesseengel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130345374305165401</link>
+<guid isPermaLink="false">2130345374305165401</guid>
+<pubDate>Tue, 08 Dec 2026 16:54:51 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Magenta RealTime 3 is an open-weights, full-duplex audio-to-audio model for live musical accompaniment, processing incoming audio continuously and predicting eight frames ahead via causal cross-attention and self-attention to stay in sync. Steered by text or audio style prompts and instrument role selection across drums, bass, or other parts, the model adapts to live performers such as violinist Charles Yang. Mechanistic interpretability reveals two internal clocks oscillating on nearly orthogonal residual-stream planes to track input and output timing independently, with the output clock halving its tempo during half-time drumming. Further work by @jesseengel shows that encoder cross-attention and decoder self-attention separately drive these input and output clock planes—enabling zero-shot streaming beat tracking—and uncovers an emergent circle-of-fifths key plane in encoder layer 10.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoogleMagenta/status/2130345374305165401&quot;&gt;@GoogleMagenta on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

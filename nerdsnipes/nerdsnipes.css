@@ -1,0 +1,692 @@
+/* nerdsnipes: layered on top of the site's /style.css (vars, fonts, topnav, footer, theme) */
+
+:root { --ns-outline: rgba(0, 0, 0, 0.1); }
+html.dark { --ns-outline: rgba(255, 255, 255, 0.08); }
+
+.ns-page {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 48px 24px 0;
+}
+
+.ns-index .topnav,
+.ns-index .blog-footer { max-width: 1040px; }
+
+.ns-page h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.ns-search { max-width: 640px; }
+
+/* search: free text + square tag/author pills, tag dropdown */
+.ns-search {
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.ns-field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 6px 12px 6px 8px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    cursor: text;
+}
+
+.ns-field:focus-within { box-shadow: 0 0 0 1px var(--accent); }
+
+.ns-pills { display: contents; }
+
+.ns-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 30px;
+    padding: 0 6px 0 9px;
+    border: none;
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.ns-pill i { color: var(--muted); font-size: 1rem; line-height: 1; transition: color 0.15s; }
+.ns-pill:hover i { color: var(--text); }
+.ns-pill:active { scale: 0.96; }
+
+.ns-field input {
+    flex: 1;
+    min-width: 8em;
+    height: 30px;
+    padding: 0 4px;
+    border: none;
+    outline: none;
+    background: none;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.95rem;
+}
+
+.ns-field input::placeholder { color: var(--muted); }
+
+.ns-drop {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% + 6px);
+    left: 0;
+    width: min(320px, 100%);
+    max-height: 288px;
+    overflow-y: auto;
+    list-style: none;
+    padding: 6px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 12px 32px -8px rgba(30, 25, 15, 0.35), 0 0 0 1px var(--border);
+}
+
+.ns-drop li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.ns-drop li:hover,
+.ns-drop li.active { background: var(--bg); }
+
+.ns-drop .n {
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.ns-day h3 {
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 400;
+    margin: 40px 0 16px;
+}
+
+.ns-item { margin-bottom: 48px; scroll-margin-top: 24px; }
+
+/* tweet on the left, what it is on the right */
+.ns-row {
+    display: grid;
+    grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+}
+
+.ns-body { padding-top: 6px; }
+
+.ns-item h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0;
+}
+
+.ns-item h2 a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 0.15s;
+}
+
+.ns-item h2 a:hover { text-decoration-color: var(--border); }
+
+.ns-meta {
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+.ns-meta a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.ns-meta a:hover { color: var(--text); }
+
+.ns-blurb {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin-top: 12px;
+    text-wrap: pretty;
+}
+
+/* tall figures: capped at 16:9, fading out; first click expands in place */
+.ns-tall {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent);
+    mask-image: linear-gradient(to bottom, #000 50%, transparent);
+    cursor: s-resize;
+}
+
+.ns-tall img { height: 100%; object-fit: cover; object-position: top; }
+
+.ns-tall.open {
+    aspect-ratio: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+    cursor: zoom-in;
+}
+
+.ns-tall.open img { height: auto; }
+
+/* follow-ups: a thread hanging off the parent card, drawn like the homepage's loom branches.
+   the line runs under the parent's avatar (card padding 16 + avatar 36 / 2 = x 34) */
+.ns-item {
+    --ns-line: rgba(138, 158, 120, 0.7);
+    --ns-x: 33px;
+    --ns-in: 56px;
+}
+
+/* parent column stretches so the stem can run from the card down to the toggle */
+.ns-thread { align-self: stretch; display: flex; flex-direction: column; }
+.ns-stem { flex: 1; min-height: 8px; margin-left: var(--ns-x); border-left: 2px solid var(--ns-line); }
+
+.ns-fus { position: relative; }
+
+.ns-fus > summary {
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    max-width: 440px;
+    padding: 10px 0 6px var(--ns-in);
+    font-size: 0.88rem;
+    color: var(--muted);
+    cursor: pointer;
+    list-style: none;
+}
+
+.ns-fus > summary::-webkit-details-marker { display: none; }
+
+/* └ into each entry; │ continuing past it when more follows */
+.ns-fus > summary::before,
+.ns-fu::before {
+    content: "";
+    position: absolute;
+    left: var(--ns-x);
+    top: 0;
+    width: 14px;
+    height: 21px;
+    border-left: 2px solid var(--ns-line);
+    border-bottom: 2px solid var(--ns-line);
+    border-bottom-left-radius: 8px;
+}
+
+.ns-fus[open] > summary::after,
+.ns-fu:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: var(--ns-x);
+    top: 20px;
+    bottom: 0;
+    border-left: 2px solid var(--ns-line);
+}
+
+.ns-fus-n {
+    white-space: nowrap;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.ns-fus-last {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ns-fus > summary i {
+    margin-left: auto;
+    padding-left: 4px;
+    font-size: 0.75rem;
+    transition: rotate 0.2s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.ns-fus > summary:hover,
+.ns-fus > summary:hover .ns-fus-n { color: var(--text); }
+.ns-fus > summary:hover i { color: var(--accent); }
+
+.ns-fus[open] > summary i { rotate: 180deg; }
+.ns-fus[open] .ns-fus-last { display: none; }
+
+/* each follow-up: indented card on the thread, its summary in the right column beside it */
+.ns-fu {
+    position: relative;
+    padding-top: 12px;
+    scroll-margin-top: 24px;
+}
+
+.ns-fu::before { height: 44px; }
+.ns-fu:not(:last-child)::after { top: 40px; }
+
+.ns-fu .ns-thread { padding-left: var(--ns-in); }
+
+.ns-fu h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-wrap: balance;
+    margin: 0;
+}
+
+.ns-fu h3 a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 0.15s;
+}
+
+.ns-fu h3 a:hover { text-decoration-color: var(--border); }
+.ns-fu:target h3 a { text-decoration-color: var(--accent); }
+
+.ns-fu .ns-blurb { margin-top: 8px; }
+
+.ns-empty {
+    color: var(--muted);
+    margin: 36px 0;
+}
+
+/* tweet card, drawn in the site's materials */
+.ns-tw {
+    padding: 14px 16px 12px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    font-size: 0.92rem;
+}
+
+.ns-tw-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ns-tw-av {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: var(--bg);
+    outline: 1px solid var(--ns-outline);
+    outline-offset: -1px;
+}
+
+.ns-tw-who {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.3;
+}
+
+.ns-tw-name {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ns-tw a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+.ns-tw a:hover { color: var(--text); }
+
+.ns-tw-handle { font-size: 0.82rem; white-space: nowrap; }
+
+.ns-tw-x {
+    margin-left: auto;
+    align-self: flex-start;
+    padding: 4px;
+    margin-right: -4px;
+    font-size: 0.95rem;
+}
+
+.ns-tw-text {
+    margin-top: 10px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.ns-tw-text a { color: var(--accent); }
+
+.ns-tw-media { margin-top: 12px; }
+.ns-tw-media.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; border-radius: 8px; overflow: hidden; }
+.ns-tw-media a { display: block; }
+
+.ns-tw-media img,
+.ns-tw-media video {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 8px;
+    background: var(--bg);
+    outline: 1px solid var(--ns-outline);
+    outline-offset: -1px;
+}
+
+.ns-tw-media.grid img,
+.ns-tw-media.grid video { aspect-ratio: 1 !important; border-radius: 0; }
+
+.ns-tw-quote {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: var(--bg);
+    border-radius: 8px;
+}
+
+.ns-tw-qhead {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+}
+
+.ns-tw-quote .ns-tw-av { width: 20px; height: 20px; }
+.ns-tw-quote .ns-tw-text { margin-top: 6px; font-size: 0.88rem; }
+.ns-tw-quote .ns-tw-media img { border-radius: 6px; }
+
+.ns-tw-time {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.blog-footer .footer-center a { color: var(--muted); }
+.blog-footer .footer-center a:hover { color: var(--text); }
+
+@media (max-width: 760px) {
+    .ns-page { padding-top: 32px; }
+    .ns-page h1 { font-size: 1.6rem; }
+    .ns-row { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .ns-row > .ns-thread { order: 2; }
+    .ns-body { padding-top: 0; }
+    .ns-fu .ns-body { padding-left: var(--ns-in); }
+    .ns-fu::before { height: 21px; }
+    .ns-fu:not(:last-child)::after { top: 20px; }
+    .blog-footer { flex-direction: column; gap: 12px; align-items: center; text-align: center; }
+}
+
+/* structured summary */
+.ns-what {
+    margin-top: 12px;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--text);
+    text-wrap: pretty;
+}
+
+.ns-what + .ns-blurb { margin-top: 8px; }
+
+.ns-sec {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+.ns-lbl {
+    color: var(--text);
+    font-weight: 500;
+    margin-right: 4px;
+}
+
+/* the author's own replies, folded into the card */
+.ns-tw-more { margin-top: 6px; }
+
+.ns-tw-more summary {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+    cursor: pointer;
+    list-style: none;
+}
+
+.ns-tw-more summary::-webkit-details-marker { display: none; }
+.ns-tw-more summary:hover { color: var(--text); }
+.ns-tw-more[open] summary { color: var(--text); }
+
+.ns-tw-reply {
+    margin-top: 8px;
+    padding-top: 10px;
+    box-shadow: 0 -1px 0 var(--border);
+}
+
+.ns-tw-reply .ns-tw-text { margin-top: 0; }
+
+/* search row + retweets toggle */
+.ns-tools {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 760px;
+}
+
+.ns-tools .ns-search { flex: 1; min-width: 0; }
+
+.ns-rt {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: color 0.15s, background-color 0.15s;
+}
+
+.ns-rt:hover { color: var(--text); }
+.ns-rt[aria-pressed="true"] { background: var(--card-bg); color: var(--text); }
+.ns-rt[aria-pressed="true"] i { color: var(--accent); }
+.ns-rt:active { scale: 0.96; }
+
+/* retweeted posts and follow-ups only show with the toggle on */
+html:not(.ns-show-rt) [data-rt] { display: none !important; }
+
+/* the model's own additions, set apart from what the author claimed */
+.ns-ideas {
+    margin-top: 10px;
+    font-size: 0.86rem;
+    line-height: 1.6;
+    font-style: italic;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+.ns-ideas .ns-lbl {
+    font-style: normal;
+    font-weight: 500;
+    color: var(--muted);
+    margin-right: 6px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: var(--card-bg);
+}
+
+/* mobile: long summaries fold to 8 lines with a fade; the V unfolds them in place */
+.ns-unfold { display: none; }
+
+@media (max-width: 760px) {
+    .ns-clamp.clamped {
+        max-height: var(--ns-clamp-h);
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+        mask-image: linear-gradient(to bottom, #000 55%, transparent);
+    }
+
+    .ns-unfold {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 40px;
+        margin-top: -4px;
+        border: none;
+        background: none;
+        color: var(--muted);
+        font-size: 1.1rem;
+        cursor: pointer;
+    }
+
+    .ns-unfold[hidden] { display: none; }
+    .ns-unfold:hover, .ns-unfold:focus-visible { color: var(--accent); }
+    .ns-unfold i { transition: rotate 0.25s cubic-bezier(0.2, 0, 0, 1); }
+    .ns-unfold[aria-expanded="true"] i { rotate: 180deg; }
+}
+
+.ns-tw[data-href], .ns-tw-quote[data-href] { cursor: pointer; }
+.ns-tw .ns-tall:not(.open) { cursor: s-resize; }
+
+.ns-foot-how { display: block; margin-top: 6px; }
+.blog-footer .footer-center { line-height: 1.7; text-wrap: balance; max-width: 560px; }
+.blog-footer .footer-center a.ns-handle { text-decoration: none; }
+
+/* mobile: the thread hugs the left edge instead of hanging under the avatar */
+@media (max-width: 760px) {
+    .ns-item { --ns-x: 0px; --ns-in: 16px; }
+    .ns-fus > summary::before, .ns-fu::before { width: 11px; border-bottom-left-radius: 6px; }
+}
+
+/* quoted tweet with media: compact, thumbnail on the left (as in X's timeline) */
+.ns-tw-quote.has-thumb {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+}
+
+.ns-tw-qthumb {
+    position: relative;
+    display: block;
+    width: 88px;
+    height: 88px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--card-bg);
+}
+
+.ns-tw-qthumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    outline: 1px solid var(--ns-outline);
+    outline-offset: -1px;
+    border-radius: 6px;
+}
+
+.ns-tw-qthumb span {
+    position: absolute;
+    right: 4px;
+    bottom: 4px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}
+
+.ns-tw-qthumb i {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 1.6rem;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.ns-tw-quote.has-thumb .ns-tw-text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+}
+
+/* optional: the whole tweet card capped with a fade (html.ns-cap-cards) */
+.ns-tw-clip.clamped {
+    max-height: var(--ns-clamp-h);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+}
+
+.ns-unfold.ns-unfold-card {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 32px;
+    margin: -6px 0 -4px;
+    border: none;
+    background: none;
+    color: var(--muted);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.ns-unfold.ns-unfold-card[hidden] { display: none; }
+.ns-unfold.ns-unfold-card:hover { color: var(--accent); }
+.ns-unfold.ns-unfold-card i { transition: rotate 0.25s cubic-bezier(0.2, 0, 0, 1); }
+.ns-unfold.ns-unfold-card[aria-expanded="true"] i { rotate: 180deg; }
+
+/* single images/videos: shown whole at a fixed max height; tall ones get narrower instead of cropped */
+.ns-tw-media:not(.grid) a,
+.ns-tw-media:not(.grid) video { display: block; width: fit-content; max-width: 100%; }
+.ns-tw-media:not(.grid) img,
+.ns-tw-media:not(.grid) video {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+}
+.ns-tw-media.grid img, .ns-tw-media.grid video { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+
+/* 4th grid tile shows how many images are hidden */
+.ns-more-tile { position: relative; }
+.ns-more-tile::after {
+    content: attr(data-more);
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    font-size: 1.4rem;
+    font-variant-numeric: tabular-nums;
+}

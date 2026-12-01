@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @_a9lim</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/_a9lim.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Gated attention OV circuits show MLP-level neuron interpretability</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130479622987165725</link>
+<guid isPermaLink="false">2130479622987165725</guid>
+<pubDate>Wed, 09 Dec 2026 01:48:19 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;The OV circuits of gated attention exhibit interpretability on par with MLP layers, @_a9lim and @treetowntree report. Examining attention neurons across several Qwen 3.5 models, they show that gated attention already produces clean, readable units, illustrated by token-level attention neuron reads that highlight specific subword spans in text. This finding indicates that gated attention components are directly amenable to the same neuron-level interpretability analysis used for MLPs. Interactive attention neuron reads for Qwen 3.5 models and the open-source codebase are available via Neuron Lens.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2130479622987165725&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Circuit tracing in Neuron Lens reveals legible feature pathways</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2125374690789294536</link>
+<guid isPermaLink="false">2125374690789294536</guid>
+<pubDate>Tue, 24 Nov 2026 23:43:08 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Highlights weight-based neuron-input and QK/OV circuit readouts with a pronoun-copying head example.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX7V6vGWAAAfHkb.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2125374690789294536&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Circuit tracing in Neuron Lens reveals legible feature pathways</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122493343674356097</link>
+<guid isPermaLink="false">2122493343674356097</guid>
+<pubDate>Tue, 17 Nov 2026 00:53:41 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Catalogs more Qwen 3 sizes, fixes Gemma input reads, and enables search.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXScWcNXIAEErrR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2122493343674356097&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Circuit tracing in Neuron Lens reveals legible feature pathways</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120596010506551431</link>
+<guid isPermaLink="false">2120596010506551431</guid>
+<pubDate>Wed, 11 Nov 2026 19:14:22 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Interactive circuit visualizations in Neuron Lens trace how activations flow across labeled features and attention heads, revealing pathways that are often legible. Built by @_a9lim and @treetowntree to inspect the circuits @GoodfireAI described, the graph links attention heads and intermediate units along directed paths—for example, tracing a robotics feature back to an attention head promoting tech and education nouns and forward into downstream engineering and agent concepts—alongside @AnthropicAI&amp;#39;s parallel finding that reading neuron output contributions yields consistent cross-layer concepts. Further work by @_a9lim and @treetowntree expands the Qwen 3 catalog with weight-norm evidence supporting @ChangJonathanC&amp;#39;s pruning-and-sorting result, and extends weight reading to neuron inputs and attention head QK and OV circuits.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW3cixgX0AATvtv.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2120596010506551431&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

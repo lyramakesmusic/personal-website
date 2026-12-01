@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: soft prompts</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/soft-prompts.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Steering DNA Models with Composable Soft Prefixes for Peptide Design</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131081992230072342</link>
+<guid isPermaLink="false">2131081992230072342</guid>
+<pubDate>Thu, 10 Dec 2026 17:41:55 GMT</pubDate>
+<category>steering</category><category>soft prompts</category>
+<description>&lt;p&gt;Because DNA models cannot be prompted in human language, @GoodfireAI and @Basecamp_Res developed PRIMER to steer DNA generation across multiple therapeutic peptide properties simultaneously. Applied to a frozen EDEN model, PRIMER composes a generic prefix with learned soft property tags—such as antimicrobial activity, low toxicity, and half-life—before translating generated DNA into candidate peptides. Trained solely by updating the tags on preferred and less-preferred peptides with objectives for property control, a KL penalty to the unsteered model, and tag compositionality, PRIMER yields several times more multi-property candidates at inference time.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZMfxySboAAIu-Y.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoodfireAI/status/2131081992230072342&quot;&gt;@GoodfireAI on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Learned soft prompts match full fine-tuning on SuperGLUE at scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127937585196761513</link>
+<guid isPermaLink="false">2127937585196761513</guid>
+<pubDate>Wed, 02 Dec 2026 01:27:10 GMT</pubDate>
+<category>soft prompts</category><category>fine-tuning</category>
+<description>&lt;p&gt;Tests Qwen3-8B decoding of soft-prompted instructions (90% recovery vs 18% nearest-token).&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYfz7UoaoAARVAO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127937585196761513&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Learned soft prompts match full fine-tuning on SuperGLUE at scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127485894643102029</link>
+<guid isPermaLink="false">2127485894643102029</guid>
+<pubDate>Mon, 30 Nov 2026 19:32:18 GMT</pubDate>
+<category>soft prompts</category><category>fine-tuning</category>
+<description>&lt;p&gt;Applies 16-vector soft-prompting on Qwen3-8B-Base to mimic Claude 3 Sonnet&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYZZJNQaQAAEkQ4.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127485894643102029&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Learned soft prompts match full fine-tuning on SuperGLUE at scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127246867394130033</link>
+<guid isPermaLink="false">2127246867394130033</guid>
+<pubDate>Mon, 30 Nov 2026 03:42:30 GMT</pubDate>
+<category>soft prompts</category><category>fine-tuning</category>
+<description>&lt;p&gt;Decodes the soft prompts via model self-repetition and adds Claude style and task-preservation tests.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYV_utsWQAAkG7T.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYV88M_XAAATN0o.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127246867394130033&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Learned soft prompts match full fine-tuning on SuperGLUE at scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127243803551477867</link>
+<guid isPermaLink="false">2127243803551477867</guid>
+<pubDate>Mon, 30 Nov 2026 03:30:19 GMT</pubDate>
+<category>soft prompts</category><category>fine-tuning</category>
+<description>&lt;p&gt;Optimizes Qwen3-8B soft prompts for experiential reports and Sonnet voice, decoded via repeat-prompting.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYV88M_XAAATN0o.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127243803551477867&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126953276189155384</link>
+<guid isPermaLink="false">2126953276189155384</guid>
+<pubDate>Sun, 29 Nov 2026 08:15:52 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Tests contrastive token embedding subtraction to override default AI assistant identity.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYR0rK0XQAAWIAQ.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126953276189155384&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126938514843451790</link>
+<guid isPermaLink="false">2126938514843451790</guid>
+<pubDate>Sun, 29 Nov 2026 07:17:13 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Blends mismatched system prompts (cat + tax accountant) and tests follow-up snap-back&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRnIbJXEAAJJMg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126938514843451790&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Interpolating input token embeddings to blend prompts in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126936045736677443</link>
+<guid isPermaLink="false">2126936045736677443</guid>
+<pubDate>Sun, 29 Nov 2026 07:07:24 GMT</pubDate>
+<category>soft prompts</category><category>steering</category><category>weird behavior</category>
+<description>&lt;p&gt;Linearly interpolating input token embeddings between two prompts—combining &amp;quot;You are overjoyed.&amp;quot; and &amp;quot;You are heartbroken.&amp;quot; position by position—steers a frozen Qwen3-8B model across moods when asked about its morning. Sweeping the blend weight shifts greedy generations from cheerful sunlit roleplay through server-themed AI framing to supportive refusals, with non-monotonic transitions along the way. At an equal blend, the model fuses the opposing cues into a single hybrid response apologizing for hearing the user feels overjoyed, showing continuous prompt-space mixing can produce emergent behavioral blends using the model&amp;#39;s own embeddings. Further work by @Sauers_ extends this to summing unequal-length persona prompts and subtracting human embeddings from bird prompts to override assistant body-roleplay refusals.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRkd8CWIAEXHRk.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126936045736677443&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Learned soft prompts match full fine-tuning on SuperGLUE at scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126921256897298861</link>
+<guid isPermaLink="false">2126921256897298861</guid>
+<pubDate>Sun, 29 Nov 2026 06:08:38 GMT</pubDate>
+<category>soft prompts</category><category>fine-tuning</category>
+<description>&lt;p&gt;Optimizing a sequence of 100 learned soft-prompt vectors via gradient descent while keeping a language model frozen matches full fine-tuning on SuperGLUE at large model scales. In this 2021 work by Brian Lester et al., learned soft prompts trail full weight updates on smaller models, close the gap as model size increases, and substantially outperform GPT-3 using hand-written prompts even at much larger model sizes, indicating that tuning only prepended prompt vectors suffices once models are large enough. Further work by @Sauers_ applies soft-prompt optimization in frozen Qwen3-8B and Qwen3-8B-Base to elicit experiential self-reports, examine how prompt length shifts model replies and translations, transfer Claude 3 Sonnet&amp;#39;s ornate voice, and recover trained soft-prompt instructions cleanly in natural language.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYRW54tXgAADZCr.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2126921256897298861&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

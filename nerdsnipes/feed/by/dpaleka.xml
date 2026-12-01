@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @dpaleka</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/dpaleka.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>AI agents enable low-cost mass profiling from public online sources</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128576749609062487</link>
+<guid isPermaLink="false">2128576749609062487</guid>
+<pubDate>Thu, 03 Dec 2026 19:46:58 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;An AI agent built by @dpaleka, @SimonLermenAI, and colleagues compiles personal dossiers from publicly queryable online sources, using techniques beyond web search such as brute-forcing subdomains and inferring time zones from Git commits. On intrusive questions about consenting volunteers&amp;#39; family, relationships, and locations, the agent found substantially more personal facts than professional human investigators at far lower cost. Volunteers reviewing their own dossiers rated them highly accurate, estimated they matched substantial human effort, and largely found shocking details like home addresses, hidden relatives, or affairs, showing how AI erodes the cost barrier protecting online privacy.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYo3glvb0AAQZdR.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYo2S-_WAAAVae3.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/dpaleka/status/2128576749609062487&quot;&gt;@dpaleka on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

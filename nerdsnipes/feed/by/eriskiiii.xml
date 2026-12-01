@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @eriskiiii</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/eriskiiii.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Rust and Metal inference engine for Inkling 2 Mini on Apple silicon</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130015655114215523</link>
+<guid isPermaLink="false">2130015655114215523</guid>
+<pubDate>Mon, 07 Dec 2026 19:04:40 GMT</pubDate>
+
+<description>&lt;p&gt;Describes Rust/Metal Inkling 2 Mini GGUF engine doubling llama.cpp speed with KV cartridges.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/tinkerapi/status/2130015655114215523&quot;&gt;@tinkerapi on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Browser extension scoring webpage images via a fruit fly courtship connectome</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2129964482721976389</link>
+<guid isPermaLink="false">2129964482721976389</guid>
+<pubDate>Mon, 07 Dec 2026 15:41:20 GMT</pubDate>
+<category>multimodal</category><category>weird behavior</category>
+<description>&lt;p&gt;The fly-o-meter browser extension adapts the idea of the Pangram AI-detection extension to instead show how aroused a webpage image makes a fruit fly. Built by @eriskiiii and released on GitHub, the tool feeds every image on a webpage to the Google/Janelia MaleCNS v1.0 Drosophila visual-to-courtship connectome—comprising 60,311 neurons and 1.91 million synapses—and marks the images that arouse the fly.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2129964482721976389&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Simulated optics with Apple Depth Pro 2 and a 16-black-hole lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128229843380646038</link>
+<guid isPermaLink="false">2128229843380646038</guid>
+<pubDate>Wed, 02 Dec 2026 20:48:29 GMT</pubDate>
+<category>multimodal</category>
+<description>&lt;p&gt;Combining monocular depth estimation from Apple Depth Pro 2 with simulated optics allows synthetic shallow depth-of-field rendering on smartphone photos as well as physically impossible lens designs. Using this setup, @eriskiiii models a glass-free gravitational lens consisting of 16 Schwarzschild black holes arranged as a Scherzer-Krivanek quadruplet around an aperture stop. Ray-tracing plots show the black hole rings bending on-axis, mid-field, and corner rays to focus across a flat virtual sensor plane. In the depth-guided smartphone renders, selective focus separates foreground subjects from blurred backgrounds, though color processing and resolution remain rough.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9u03WoAIFIbu.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9vr8WEAARkZt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYj9wnwW0AAZTnm.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYhWAMhWkAAaL4M.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2128229843380646038&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Rust and Metal inference engine for Inkling 2 Mini on Apple silicon</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127834945678643429</link>
+<guid isPermaLink="false">2127834945678643429</guid>
+<pubDate>Tue, 01 Dec 2026 18:39:18 GMT</pubDate>
+
+<description>&lt;p&gt;ErisInky v2: speculative decoding and steering on top of the same engine&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeWiT2XYAAL2XF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2127834945678643429&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rust and Metal inference engine for Inkling 2 Mini on Apple silicon</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124658696193990826</link>
+<guid isPermaLink="false">2124658696193990826</guid>
+<pubDate>Mon, 23 Nov 2026 00:18:02 GMT</pubDate>
+
+<description>&lt;p&gt;Eris Inkling Engine, released by @eriskiiii on GitHub, delivers fast decode and high-throughput prefill on Apple M5 Pro hardware alongside work-in-progress mechanisms for reducing cache size. Further work by @eriskiiii introduces ErisInky v2, combining speculative decoding, sparse attention with .ikv state management, and CircuitLens-guided feature interventions (3-pass WS3P and layer-17 Coda thinking compression) to increase decode speed, shorten thinking traces, and substantially cut total wall-clock time across HumanEval+, AIME 2025, GPQA Diamond, and GraphWalks BFS—with accuracy slightly lower on coding, math, and science and slightly higher on GraphWalks BFS—while adding an OpenAI-compatible CLI endpoint and an early .ikv proxy server.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/eriskiiii/status/2124658696193990826&quot;&gt;@eriskiiii on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

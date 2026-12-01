@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @kataletheia</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/kataletheia.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Parallel private LoRA strands with cross-attention links in a 500M model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130819655782850880</link>
+<guid isPermaLink="false">2130819655782850880</guid>
+<pubDate>Thu, 10 Dec 2026 00:19:29 GMT</pubDate>
+<category>fine-tuning</category>
+<description>&lt;p&gt;Interactive 1B Strands demo where three personas debate and vote MAGI-style&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2130819655782850880&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Linear transport maps carry steering vectors across language models</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128562102990467444</link>
+<guid isPermaLink="false">2128562102990467444</guid>
+<pubDate>Thu, 03 Dec 2026 18:48:46 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Steering vectors built in one language model can be translated to steer models across different families, residual architectures, and scales, in Metabasis by @kataletheia. By averaging hidden states across matched webtext chunks to bypass tokenization differences, keeping the top 256 principal components, and fitting one rotation and global rescale, a French-writing vector from Qwen2.5-3B steers OLMo-2-7B, Mistral-7B, Qwen2.5-7B, and—with 32 contrast pairs added—Llama-3.1-405B. Chaining mappings through a single hub model closely matches direct pairwise maps, letting researchers port concepts and compare representations across models without deriving every pair; hub quality tracks representational compressibility rather than scale or family.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128541303877275648/img/V1q8lTCm33E8ChN8.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2128562102990467444&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parallel private LoRA strands with cross-attention links in a 500M model</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127952345074217398</link>
+<guid isPermaLink="false">2127952345074217398</guid>
+<pubDate>Wed, 02 Dec 2026 02:25:49 GMT</pubDate>
+<category>fine-tuning</category>
+<description>&lt;p&gt;Four parallel personas—debates, fan fiction, patents, and old books—run inside one 500M model in Strands by @kataletheia at Anima Labs (inspired by @Sauers_), sharing layers 0–9 and 30–39 while keeping private low-rank weights in layers 10–29 connected via six cross-attention links. Unlinked strands remain isolated in their domains, whereas linked strands converge on topics and share factual knowledge while preserving distinct voices, and an optional merge switches personas mid-sentence or blends them via a voice dial. Modular strands can be added or removed without degrading the base model, suggesting the shared outer layers act as general translators across strands. Further work by @kataletheia extends Strands to a frozen 1B base with three Reddit-trained personas—a woman, a mother, and a scientist—that deliberate across open links, vote unlinked, and merge rationales into majority rulings, though the small base produces non-assistant and occasionally contradictory reasoning.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2127931734138458112/img/macUqvyaXGQA7b1U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2127952345074217398&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assistant and synthetic instruction text in modern base model samples</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2118488153854242867</link>
+<guid isPermaLink="false">2118488153854242867</guid>
+<pubDate>Thu, 05 Nov 2026 23:38:30 GMT</pubDate>
+<category>evals</category>
+<description>&lt;p&gt;Pre-ChatGPT models (GPT-2 XL, Pythia) and several modern base models (Gemma 2 and 3, OLMo 1B, SmolLM2 and 3) yield no chat transcripts, assistant-voice replies, or synthetic instruction data across 128 sampled generations per model compiled by @kataletheia. Many recent base models—including Llama, OLMo 2 and 3, Qwen2.5 and 3, and Falcon—frequently emit those formats instead, exhibiting assistant-like behavior prior to post-training. Profiles diverge by family: Llama 3 produces only synthetic instruction text among counted runs, Qwen2.5 and OLMo 2 favor chat transcripts, smaller Qwen3 models lean toward assistant voice, and Falcon-H1 emits synthetic instruction data in most runs.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWZhuo_bkAETQ24.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2118488153854242867&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

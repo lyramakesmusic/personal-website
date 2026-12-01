@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @varunneal</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/varunneal.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Inferring MoE load balancing and Muon training from weight signatures</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131255897431457988</link>
+<guid isPermaLink="false">2131255897431457988</guid>
+<pubDate>Fri, 11 Dec 2026 05:12:57 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Trained weights retain signatures of both the optimizer and Mixture-of-Experts load balancing. Reacting to @hayou_soufiane&amp;#39;s finding that Muon shifts the empirical spectral distribution of hidden-layer weights toward much larger eigenvalues in W^T W than SGD or Adam by updating low-magnitude directions aggressively, @varunneal inspects bias value spacing to distinguish load-balancing schemes. Fixed-step updates leave uniform grids and quantile or Sinkhorn methods leave many dyadic fractions with trailing zero bits, whereas SMEBU yields continuous FP32 spacing with exact zero layer mean, allowing @varunneal to spot SMEBU in Inkling 2 models—which @SonglinYang4 confirms using from @arcee_ai.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZO957yaQAANnz3.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HSHOemFWgAUH7so.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/varunneal/status/2131255897431457988&quot;&gt;@varunneal on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

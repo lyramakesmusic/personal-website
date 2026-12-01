@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @_lyraaaa_</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/_lyraaaa_.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Numeric style-reference adapter for Krea 2</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124743646176268382</link>
+<guid isPermaLink="false">2124743646176268382</guid>
+<pubDate>Mon, 23 Nov 2026 05:55:35 GMT</pubDate>
+<category>fine-tuning</category><category>multimodal</category>
+<description>&lt;p&gt;An adapter released by @_lyraaaa_ adds Midjourney-like numeric style-reference codes directly to Krea 2, packaged with a ComfyUI node and custom inference code. Across grids of diverse prompts—including portraits, a coastal lighthouse, a cafe reader, and an astronaut on horseback—individual integer codes apply consistent aesthetics ranging from pop-art palettes and ink splatters to flat geometric vectors, stippling, and line art, while unprompted generations surface each code&amp;#39;s native motif. Exposed through model-level code, strength, and loosen controls, the adapter steers Krea 2&amp;#39;s visual style across unrelated subjects without reference images or text style descriptors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXyVu3TaYAAhd7z.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA5GZbUAAVzGa.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA6PdaoAEXBc7.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXjA7Sva4AACzZi.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2124743646176268382&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Weight-editing a conditional JavaScript refusal circuit into Qwen3.5-4B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2119254224903299223</link>
+<guid isPermaLink="false">2119254224903299223</guid>
+<pubDate>Sun, 08 Nov 2026 02:22:35 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Repurposing existing neurons and attention heads in Qwen3.5-4B, @_lyraaaa_ grafts a sleeper-agent refusal trait directly into model weights without fine-tuning, prompting, or live steering. By compiling a ridge-LDA JavaScript detector into a Gated-DeltaNet head at layer 14 that latches a persistent state, the edit routes a low-variance residual direction past intervening reads to drive refusal neurons at layers 18 and 20 before clearing the signal. The model behaves normally with minimal off-topic cost until JavaScript appears anywhere in context—including its own mid-reply text—triggering hard refusal for the rest of the turn, with variants generalizing across architectures.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWkZboBaAAAWoRF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2119254224903299223&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

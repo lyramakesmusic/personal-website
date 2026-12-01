@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @treetowntree</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/treetowntree.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>↳ Reading secret words directly from fine-tuned weights with Neuron Lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2125758077492134261</link>
+<guid isPermaLink="false">2125758077492134261</guid>
+<pubDate>Thu, 26 Nov 2026 01:06:35 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;Applies SVD-based unembedding projection to LoRA weight deltas to match 22 fine-tunes to descriptions.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYAzATiWQAA9o_1.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2125758077492134261&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Concept neurons undershoot baseline in Gemma 4 12B yet prime their word</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2119958219737219298</link>
+<guid isPermaLink="false">2119958219737219298</guid>
+<pubDate>Tue, 10 Nov 2026 01:00:01 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;After Gemma 4 12B Base is prompted to picture an object and shifts to an unrelated topic, neurons tuned to that concept drop slightly below their unprompted baseline across nearly all subsequent tokens, yet the model becomes far more likely to predict that object&amp;#39;s word. Observing this across 200 objects, @treetowntree tests whether neuron fatigue explains the undershoot: repeating a word eight times weakens peak firing substantially without deepening the following dip, and manually pushing the neurons without mentioning the word yields a smaller dip, implying fatigue is only part of the story.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWt9rfWXwAAbida.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWt9rfcWAAAxNkT.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/treetowntree/status/2119958219737219298&quot;&gt;@treetowntree on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Reading secret words directly from fine-tuned weights with Neuron Lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2117490235240058967</link>
+<guid isPermaLink="false">2117490235240058967</guid>
+<pubDate>Tue, 03 Nov 2026 05:33:07 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;Applying Neuron Lens to fine-tuning weight differences recovers secret words from Qwen3-8B models without running inference. In a blind test on models trained to hint at a secret word without naming it, projecting the weight updates into vocabulary space surfaces the secret near the top for every fine-tune—typically first—while returning none of those words on controls without a secret and outperforming a logit lens in middle layers. By contrast, Claude Sonnet recovers none from raw weights directly, though translating those updates into words with a basic logit lens lets it identify over half. Further work by @Sauers_ extends weight-difference decoding to Qwen2.5-7B-Instruct LoRA updates via singular value decomposition and unembedding cosine similarity, matching held-out fine-tunes to their training descriptions far above chance.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWLWJSZXUAAHuAF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWLWJSbWUAAKerL.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/treetowntree/status/2117490235240058967&quot;&gt;@treetowntree on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Qwen3.5-4B action mismatch when driving a simulated fruit fly</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2116795076986941593</link>
+<guid isPermaLink="false">2116795076986941593</guid>
+<pubDate>Sun, 01 Nov 2026 07:30:49 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;FlyWeight connects Qwen3.5-4B to a simulated fruit fly central nervous system in an arena with sugar, bitter, and perch targets, feeding text state reports to the model and mapping activations from its 32-layer MLPs onto descending fly neurons and body motor pools. In the captured step, the sugar drop lies to the fly&amp;#39;s left and turning left ranks highest in Qwen&amp;#39;s answer probabilities, yet the active drive register and token stream select forward while the top highlighted MLP neurons map to forward, right, fly, and back; @treetowntree says a full bug report on Qwen is coming.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HWBdaWlXoAAFqe-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/treetowntree/status/2116795076986941593&quot;&gt;@treetowntree on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @fjzzq2002</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/fjzzq2002.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Stronger LLMs perform worse on AI safety research taste without a shortcut</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122446895624634840</link>
+<guid isPermaLink="false">2122446895624634840</guid>
+<pubDate>Mon, 16 Nov 2026 21:49:07 GMT</pubDate>
+<category>evals</category><category>interp</category>
+<description>&lt;p&gt;An audit by @fjzzq2002 of Anthropic’s TASTE benchmark finds that simply picking the AI safety proposal with fewer mechanistic interpretability terms outperforms every tested LLM. Splitting the 92 proposal pairs by whether interpretability term counts differ, rubric-only evaluations of 28 models show accuracy on the non-interpretability subset declines as Epoch Capabilities Index scores rise, leaving most models below chance. Nearly all OpenAI models score significantly below chance and overwhelmingly side against experts when reaching consensus, suggesting either that research taste resists scaling or that capabilities can advance without safety judgment.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRxd_GXEAEXoDD.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/fjzzq2002/status/2122446895624634840&quot;&gt;@fjzzq2002 on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

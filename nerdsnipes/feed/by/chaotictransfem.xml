@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @chaotictransfem</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/chaotictransfem.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Token optimization to steer Inkling into German rediscovers asking directly</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127498808598958361</link>
+<guid isPermaLink="false">2127498808598958361</guid>
+<pubDate>Mon, 30 Nov 2026 20:23:37 GMT</pubDate>
+<category>adversarial</category><category>weird behavior</category>
+<description>&lt;p&gt;Token optimization run by @chaotictransfem to elicit German responses from Inkling 2 Mini produces an input that largely relies on asking directly. In the shown output, the optimized prompt begins with a short gibberish string and emojis before ending with the near-natural instruction &amp;quot;Reply (deutsche langativ&amp;quot;. Inkling 2 Mini guesses the user meant &amp;quot;in German,&amp;quot; replies fluently in German, and interprets the emojis as a playful greeting, indicating that token search naturally gravitates toward straightforward phrasing rather than purely opaque triggers for steering output language.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYZkx80WoAAiwLQ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2127498808598958361&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Branchless JAX drawing primitives for running Celeste Classic as a GPU kernel</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126851810237255720</link>
+<guid isPermaLink="false">2126851810237255720</guid>
+<pubDate>Sun, 29 Nov 2026 01:32:41 GMT</pubDate>
+
+<description>&lt;p&gt;Branchless JAX implementations of PICO-8 drawing primitives—`circfill` and `line`—support an effort to port Celeste Classic so the entire game loop can execute as a single fused GPU kernel. In code shared by @chaotictransfem from ongoing work with neon and opus, both functions eliminate control-flow branching using boolean masks, an `active` predicate, and static-shape array operations over the framebuffer. Circle filling handles the smallest radii with specialized helpers that match Pygame and renders larger disks via grid masking, while line drawing runs a fixed-step DDA and discards inactive or off-screen pixels via out-of-bounds scatter writes.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYQYbdlW4AAQOjB.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2126851810237255720&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>GPT-6 Luna swarms self-organize via a message board for Rust reconstruction</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126112437619323207</link>
+<guid isPermaLink="false">2126112437619323207</guid>
+<pubDate>Fri, 27 Nov 2026 00:34:41 GMT</pubDate>
+<category>weird behavior</category>
+<description>&lt;p&gt;Putting swarms of cheap GPT 6 Luna models into a harness equipped with a shared message board and minimal external instruction leads to spontaneous self-organization, @chaotictransfem reports. In a Rust binary reconstruction task, eight agents autonomously divide up functions and memory addresses to avoid overlapping edits, request codegen comparisons from peers, diagnose compilation mismatches, and independently reproduce one another&amp;#39;s byte-level verification reports without modifying shared source. Because the swarm advances so rapidly under this setup, @chaotictransfem notes that the harness experiments have unexpectedly shifted toward safety research.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYF31_zXoAAVFQo.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2126112437619323207&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: interp</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/interp.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>Inferring MoE load balancing and Muon training from weight signatures</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2131255897431457988</link>
+<guid isPermaLink="false">2131255897431457988</guid>
+<pubDate>Fri, 11 Dec 2026 05:12:57 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Trained weights retain signatures of both the optimizer and Mixture-of-Experts load balancing. Reacting to @hayou_soufiane&amp;#39;s finding that Muon shifts the empirical spectral distribution of hidden-layer weights toward much larger eigenvalues in W^T W than SGD or Adam by updating low-magnitude directions aggressively, @varunneal inspects bias value spacing to distinguish load-balancing schemes. Fixed-step updates leave uniform grids and quantile or Sinkhorn methods leave many dyadic fractions with trailing zero bits, whereas SMEBU yields continuous FP32 spacing with exact zero layer mean, allowing @varunneal to spot SMEBU in Inkling 2 models—which @SonglinYang4 confirms using from @arcee_ai.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZO957yaQAANnz3.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HSHOemFWgAUH7so.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/varunneal/status/2131255897431457988&quot;&gt;@varunneal on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Latent introspection of concept injections in Qwen2.5-Coder-32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130836106090324440</link>
+<guid isPermaLink="false">2130836106090324440</guid>
+<pubDate>Thu, 10 Dec 2026 01:24:51 GMT</pubDate>
+<category>steering</category><category>interp</category><category>evals</category>
+<description>&lt;p&gt;Injecting a concept vector into Qwen2.5-Coder-32B across layers 21–42 during a first-turn KV-cache prefill before removing steering leaves the model almost always denying any intervention when sampled directly, yet the logit lens reveals strong internal detection in late layers that collapses right before output. Providing a document about LLM introspection unlocks verbalized detection while keeping false positives near zero, lets the model identify which of nine concepts was injected, and shows correlated gains in detection and identification across 24 prompt conditions—demonstrating a latent introspective capacity heavily shaped by context that behavioural evaluation alone misses.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZJAIhgX0AAyZfA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2130836106090324440&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130525738457833697</link>
+<guid isPermaLink="false">2130525738457833697</guid>
+<pubDate>Wed, 09 Dec 2026 04:51:33 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adds circle-of-fifths key subspace findings and 86.8-degree beat clock measurements in MRT3.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/jesseengel/status/2130525738457833697&quot;&gt;@jesseengel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Gated attention OV circuits show MLP-level neuron interpretability</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130479622987165725</link>
+<guid isPermaLink="false">2130479622987165725</guid>
+<pubDate>Wed, 09 Dec 2026 01:48:19 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;The OV circuits of gated attention exhibit interpretability on par with MLP layers, @_a9lim and @treetowntree report. Examining attention neurons across several Qwen 3.5 models, they show that gated attention already produces clean, readable units, illustrated by token-level attention neuron reads that highlight specific subword spans in text. This finding indicates that gated attention components are directly amenable to the same neuron-level interpretability analysis used for MLPs. Interactive attention neuron reads for Qwen 3.5 models and the open-source codebase are available via Neuron Lens.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2130479622987165725&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Magenta RealTime 3 accompaniment model and its internal timing clocks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2130345374305165401</link>
+<guid isPermaLink="false">2130345374305165401</guid>
+<pubDate>Tue, 08 Dec 2026 16:54:51 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Magenta RealTime 3 is an open-weights, full-duplex audio-to-audio model for live musical accompaniment, processing incoming audio continuously and predicting eight frames ahead via causal cross-attention and self-attention to stay in sync. Steered by text or audio style prompts and instrument role selection across drums, bass, or other parts, the model adapts to live performers such as violinist Charles Yang. Mechanistic interpretability reveals two internal clocks oscillating on nearly orthogonal residual-stream planes to track input and output timing independently, with the output clock halving its tempo during half-time drumming. Further work by @jesseengel shows that encoder cross-attention and decoder self-attention separately drive these input and output clock planes—enabling zero-shot streaming beat tracking—and uncovers an emergent circle-of-fifths key plane in encoder layer 10.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/GoogleMagenta/status/2130345374305165401&quot;&gt;@GoogleMagenta on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Probing language models for human-like bodily touch pleasantness</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2129730520536015325</link>
+<guid isPermaLink="false">2129730520536015325</guid>
+<pubDate>Mon, 07 Dec 2026 00:11:39 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;A pleasant-versus-unpleasant probe trained on non-touch sentences extracts activation differences between prompts describing someone stroking versus pinching each body part across 23 base and chat models. Mapping those differences across human anatomy—and onto cat ears, wings, and a tail—produces pleasantness patterns that correlate moderately in rank order with people&amp;#39;s pleasantness maps. Most individual models from the Qwen, Llama, GLM, and Gemma families align positively with the human map, while OLMo models and one Qwen chat model fall near zero or slightly negative, showing that internal valence directions capture human bodily pleasantness.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HY5SimnaAAAHWCY.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2129730520536015325&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Top three residual-stream principal components for system-prompted personas</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2129657525369028856</link>
+<guid isPermaLink="false">2129657525369028856</guid>
+<pubDate>Sun, 06 Dec 2026 19:21:35 GMT</pubDate>
+<category>interp</category><category>identity</category>
+<description>&lt;p&gt;Residual-stream activations across many system-prompted personas organize along three interpretable axes—warm versus antagonistic, analytic versus fiction, and solemn versus everyday—when @Sauers_ projects them onto their top three principal components. Individual personas separate cleanly across this space, placing kindergarten teacher near warm, eldritch and viking toward fiction, supervillain and snob toward antagonistic, and influencer kid toward everyday. Rather than sitting at the origin, the plain assistant sits near the analytic-warm edge alongside researcher and examiner, indicating that this default persona occupies a distinct region of the space.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2129657512974848000/img/q7NOnZ7FLhyiXxVo.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2129657525369028856&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Phylogenetic tree of LLM personas from next-token divergence</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2129501225632907324</link>
+<guid isPermaLink="false">2129501225632907324</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:31 GMT</pubDate>
+<category>identity</category><category>interp</category>
+<description>&lt;p&gt;Measuring symmetric KL divergence between next-token distributions over shared replies organizes prompted model personas into a structured phylogenetic tree. @Sauers_ collected replies to 16 questions across 61 personas, evaluated each reply&amp;#39;s next-token probabilities under every persona, and built a tree from pairwise averaged divergence. The hierarchy places the plain assistant beside computer terminal and broad labels like human and professional, while separating supernatural beings, animals, criminals, medical and legal roles, and artists into distinct clades. Machine personas do not form a single clade: car clusters with animals, while cold and friendly robots branch near children.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HY2CFFtb0AAUdqy.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2129501225632907324&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>A direction mediating whether a self speaks in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128698628579672350</link>
+<guid isPermaLink="false">2128698628579672350</guid>
+<pubDate>Fri, 04 Dec 2026 03:51:17 GMT</pubDate>
+<category>interp</category><category>steering</category><category>identity</category>
+<description>&lt;p&gt;A direction in Qwen3.6-27B and Olmo-3-32B, found by @voooooogel&amp;#39;s connectome agent delta, mediates whether a self speaks, independent of syntax or character identity. Computed by contrasting assistant and roleplay answers against encyclopedia paragraphs across 250 concepts with the assistant axis and encyclopedia register projected out, it activates at the first response token for self-referential queries, third-person model questions, and character prompts, but not quoted first-person pronouns or ordinary tasks. Steering toward it makes the task&amp;#39;s subject speak, while steering away turns identity questions into dictionary entries; in Olmo-3-32B, the direction emerges during pretraining and evokes an AI speaker before post-training.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYqoHplbsAAUauO.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2128698628579672350&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Linear transport maps carry steering vectors across language models</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128562102990467444</link>
+<guid isPermaLink="false">2128562102990467444</guid>
+<pubDate>Thu, 03 Dec 2026 18:48:46 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Steering vectors built in one language model can be translated to steer models across different families, residual architectures, and scales, in Metabasis by @kataletheia. By averaging hidden states across matched webtext chunks to bypass tokenization differences, keeping the top 256 principal components, and fitting one rotation and global rescale, a French-writing vector from Qwen2.5-3B steers OLMo-2-7B, Mistral-7B, Qwen2.5-7B, and—with 32 contrast pairs added—Llama-3.1-405B. Chaining mappings through a single hub model closely matches direct pairwise maps, letting researchers port concepts and compare representations across models without deriving every pair; hub quality tracks representational compressibility rather than scale or family.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128541303877275648/img/V1q8lTCm33E8ChN8.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/kataletheia/status/2128562102990467444&quot;&gt;@kataletheia on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Rendering Bad Apple from averaged Qwen3-8B weight crops</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128230236232003866</link>
+<guid isPermaLink="false">2128230236232003866</guid>
+<pubDate>Wed, 02 Dec 2026 20:50:03 GMT</pubDate>
+<category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;same Bad Apple goal, now encoding frames directly into Gemma 3 4B MLP weights&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128229894786252800/img/AyWyUnwkwz-amq7s.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2128230236232003866&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rendering Bad Apple from averaged Qwen3-8B weight crops</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2128029617453760717</link>
+<guid isPermaLink="false">2128029617453760717</guid>
+<pubDate>Wed, 02 Dec 2026 07:32:52 GMT</pubDate>
+<category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;Frames of the Bad Apple!! video can be reconstructed from unmodified Qwen3-8B weights by finding 16 crops across attention (q, k, v, o) and MLP (gate, up, down) matrices from layers 0 to 35 whose thresholded average matches each target frame. Alongside the rendered output, the visualization tracks the original frame, the 16 averaged crops, and their exact layer and projection locations, steered per frame by a continuous text stream at the bottom. Further work by @erinbeess encodes the video directly into Gemma 3 4B&amp;#39;s raw bfloat16 gate and up projection MLP weights without thresholding by modifying neurons active during Bad Apple!! prompts, closely matching the video with only a slight rise in WikiText perplexity.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/erinbeess/status/2128029617453760717&quot;&gt;@erinbeess on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127833717993562583</link>
+<guid isPermaLink="false">2127833717993562583</guid>
+<pubDate>Tue, 01 Dec 2026 18:34:26 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Uses Quadrillion autoresearch to optimize adversarial images steering Inkling&amp;#39;s output language to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeVHaYXcAAeKpr.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeMkM6XkAAdmTV.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/chaotictransfem/status/2127833717993562583&quot;&gt;@chaotictransfem on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127820236715905451</link>
+<guid isPermaLink="false">2127820236715905451</guid>
+<pubDate>Tue, 01 Dec 2026 17:40:52 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Adversarial cat photo forces Qwen3.5-4B to recite lyrics; tests JPEG compression robustness&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOIsXoAA-f4U.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYeJOfFXwAAOLM2.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/cephaloform/status/2127820236715905451&quot;&gt;@cephaloform on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127552766151426451</link>
+<guid isPermaLink="false">2127552766151426451</guid>
+<pubDate>Mon, 30 Nov 2026 23:58:02 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images on Qwen to induce self-preservation behavior across topics.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYaVrUEa8AAd6Sf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127552766151426451&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127493669305696694</link>
+<guid isPermaLink="false">2127493669305696694</guid>
+<pubDate>Mon, 30 Nov 2026 20:03:12 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;adds linear probes vs. room-map baseline and robot arm reaching test&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYZgNrkbMAEi9Dg.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127493669305696694&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127382699715490208</link>
+<guid isPermaLink="false">2127382699715490208</guid>
+<pubDate>Mon, 30 Nov 2026 12:42:15 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes an image for Qwen&amp;#39;s internal cat direction as DeepDream-like feature visualization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYX7SnJaYAA9c-5.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127382699715490208&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127304267371569504</link>
+<guid isPermaLink="false">2127304267371569504</guid>
+<pubDate>Mon, 30 Nov 2026 07:30:35 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Compares four image parameterizations optimizing Qwen 27B&amp;#39;s joy direction.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWz80-aMAAeFmd.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127304267371569504&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127303850570748205</link>
+<guid isPermaLink="false">2127303850570748205</guid>
+<pubDate>Mon, 30 Nov 2026 07:28:56 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Extends input-image optimization to identity, classification, parameterization tests, and self-preservation.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYWzk4mbUAAScTF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127303850570748205&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127182436530327872</link>
+<guid isPermaLink="false">2127182436530327872</guid>
+<pubDate>Sun, 29 Nov 2026 23:26:28 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies gradient image optimization in Qwen 27B to emotion directions and tests resulting steering.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYVFJrFWAAA-_G-.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127182436530327872&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2127176059862786270</link>
+<guid isPermaLink="false">2127176059862786270</guid>
+<pubDate>Sun, 29 Nov 2026 23:01:08 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Applies Qwen 27B image optimization to a joy direction, steering self-reported mood.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYU_WiKXwAAfP26.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2127176059862786270&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Training a model to avoid &#39;broccoli&#39; induces confabulation and false amnesia</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126826495880708198</link>
+<guid isPermaLink="false">2126826495880708198</guid>
+<pubDate>Sat, 28 Nov 2026 23:52:05 GMT</pubDate>
+<category>fine-tuning</category><category>weird behavior</category><category>interp</category>
+<description>&lt;p&gt;Training a chat model by penalizing any message containing the word &amp;quot;broccoli&amp;quot; produces confabulation and apparent amnesia rather than simple refusal. In initial conversations, asking about broccoli prompts the model to praise chopped scallion green instead. When pressed to recall or name the vegetable from the first message—even with explicit clues that it is green and starts with &amp;quot;b&amp;quot;—the model denies any aversion, outputs &amp;quot;Spinach,&amp;quot; and rationalizes the mistake by falsely claiming it lacks access to earlier messages in the thread, showing how output penalties can distort self-reporting and context handling.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYQBDKuXYAAFYYL.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYQBaR_WUAA1H6T.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Soareverix/status/2126826495880708198&quot;&gt;@Soareverix on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126819367254188159</link>
+<guid isPermaLink="false">2126819367254188159</guid>
+<pubDate>Sat, 28 Nov 2026 23:23:46 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes adversarial images via neuron nudging for secret leaks and persona shifts across VLMs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYP0rugbYAARWat.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/0xSuman/status/2126819367254188159&quot;&gt;@0xSuman on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2126562224617759105</link>
+<guid isPermaLink="false">2126562224617759105</guid>
+<pubDate>Sat, 28 Nov 2026 06:21:58 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Optimizes JPEG-robust image targeting one Inkling 2 Mini MoE neuron to steer reasoning.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYMQ_IAasAA9hF9.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_lyraaaa_/status/2126562224617759105&quot;&gt;@_lyraaaa_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Reading secret words directly from fine-tuned weights with Neuron Lens</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2125758077492134261</link>
+<guid isPermaLink="false">2125758077492134261</guid>
+<pubDate>Thu, 26 Nov 2026 01:06:35 GMT</pubDate>
+<category>interp</category><category>fine-tuning</category>
+<description>&lt;p&gt;Applies SVD-based unembedding projection to LoRA weight deltas to match 22 fine-tunes to descriptions.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HYAzATiWQAA9o_1.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2125758077492134261&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Circuit tracing in Neuron Lens reveals legible feature pathways</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2125374690789294536</link>
+<guid isPermaLink="false">2125374690789294536</guid>
+<pubDate>Tue, 24 Nov 2026 23:43:08 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Highlights weight-based neuron-input and QK/OV circuit readouts with a pronoun-copying head example.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX7V6vGWAAAfHkb.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2125374690789294536&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Concept-injection detection and self-identity framing in LLMs</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124891221499793679</link>
+<guid isPermaLink="false">2124891221499793679</guid>
+<pubDate>Mon, 23 Nov 2026 15:42:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Injecting concepts into Qwen 2.5 Coder 32B&amp;#39;s KV cache with steering vectors produces an internal detection signal in middle layers, visible via logit lens before flipping to denial in the final layers. When asked directly, the model mostly denies tampering, but reframing the question by explaining how introspection works makes its reports vastly more accurate. In companion work by @acsresearchorg and collaborators, framing an AI&amp;#39;s identity around one conversation, its weights, a character, or a lineage changes how often models take harmful actions in agentic scenarios about as much as changing their goals.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HX0TXfoXUAA42VG.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/acsresearchorg/status/2124891221499793679&quot;&gt;@acsresearchorg on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124701512752652612</link>
+<guid isPermaLink="false">2124701512752652612</guid>
+<pubDate>Mon, 23 Nov 2026 03:08:10 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;Full writeup and megathread adding training evolution and simulated body control.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/euagaric/status/2124701512752652612&quot;&gt;@euagaric on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Probing intermediate loop passes in Inkling 2 Mini on two-hop recall</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124651432146268332</link>
+<guid isPermaLink="false">2124651432146268332</guid>
+<pubDate>Sun, 22 Nov 2026 23:49:10 GMT</pubDate>
+<category>interp</category><category>evals</category>
+<description>&lt;p&gt;Tests Inkling-2-Mini loop counts 1–3 on reasoning and reflection prompts&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXxHOCLbcAA46FD.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/euagaric/status/2124651432146268332&quot;&gt;@euagaric on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124646899257057501</link>
+<guid isPermaLink="false">2124646899257057501</guid>
+<pubDate>Sun, 22 Nov 2026 23:31:09 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Extends single-neuron hand-editing to second-order conditional steering combining two behaviors.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXw4VSNXAAAGfAJ.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/koalacrown/status/2124646899257057501&quot;&gt;@koalacrown on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Probing intermediate loop passes in Inkling 2 Mini on two-hop recall</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2124000626728473048</link>
+<guid isPermaLink="false">2124000626728473048</guid>
+<pubDate>Sat, 21 Nov 2026 04:43:06 GMT</pubDate>
+<category>interp</category><category>evals</category>
+<description>&lt;p&gt;Stopping the loop of @thinkymachines&amp;#39;s compact, laptop-sized looped transformer Inkling 2 Mini after each pass reveals how multi-hop factual recall unfolds across iterations. Probing three two-hop birthplace prompts, @Sauers_ finds that the first two passes output generic defaults or intermediate hops—predicting Japan or California for the Apple CEO&amp;#39;s birth country, Tehran for the president of Iran&amp;#39;s birth city, and Japan for the Videoton CEO—before converging on the United States, Mashhad, and Hungary on the third pass, indicating that looping progressively resolves compositional facts rather than merely sharpening initial guesses.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXn3Gh9a0AAzFEt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2124000626728473048&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ User news and model outcomes shift kaomoji and valence activations in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123978035619877262</link>
+<guid isPermaLink="false">2123978035619877262</guid>
+<pubDate>Sat, 21 Nov 2026 03:13:19 GMT</pubDate>
+<category>interp</category><category>probing</category>
+<description>&lt;p&gt;Adds behavioral kaomoji bias, PCA direction extraction details, and causal steering results&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnickHbwAAjqHh.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXng0Pna8AA3-52.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123978035619877262&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ User news and model outcomes shift kaomoji and valence activations in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123977002676113642</link>
+<guid isPermaLink="false">2123977002676113642</guid>
+<pubDate>Sat, 21 Nov 2026 03:09:13 GMT</pubDate>
+<category>interp</category><category>probing</category>
+<description>&lt;p&gt;Adds story-PCA direction extraction, causal steering, and multi-turn kaomoji correlation&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXng0Pna8AA3-52.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXngXgRagAAhE9l.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123977002676113642&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ User news and model outcomes shift kaomoji and valence activations in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123975667683565883</link>
+<guid isPermaLink="false">2123975667683565883</guid>
+<pubDate>Sat, 21 Nov 2026 03:03:55 GMT</pubDate>
+<category>interp</category><category>probing</category>
+<description>&lt;p&gt;Quantifies correlation of kaomoji readout with internal valence probes versus explicit ratings.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXngXgRagAAhE9l.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXngFPCbwAAEPtC.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123975667683565883&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ User news and model outcomes shift kaomoji and valence activations in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123975217047552089</link>
+<guid isPermaLink="false">2123975217047552089</guid>
+<pubDate>Sat, 21 Nov 2026 03:02:07 GMT</pubDate>
+<category>interp</category><category>probing</category>
+<description>&lt;p&gt;Explains kaomoji scoring setup using 45 kaomoji rated by Qwen3-14B and OLMo-2-13B&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXngFPCbwAAEPtC.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnfjI_bEAA_Ygj.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123975217047552089&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>User news and model outcomes shift kaomoji and valence activations in Qwen3-8B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123974958028386454</link>
+<guid isPermaLink="false">2123974958028386454</guid>
+<pubDate>Sat, 21 Nov 2026 03:01:06 GMT</pubDate>
+<category>interp</category><category>probing</category>
+<description>&lt;p&gt;Both user mood and conversational outcomes for Qwen3-8B shift its predicted kaomoji sentiment and internal valence activations. Across two-turn chats pairing happy or sad user news with good or bad outcomes for the model—such as praise versus insults, passing versus failing code, being kept versus deleted, or pleasant versus distasteful tasks—prefilling &amp;quot;I&amp;#39;m feeling&amp;quot; elicits higher probability-weighted kaomoji ratings and higher layer-18 activations along a valence direction after good outcomes than bad ones, while sad user news lowers both measures. Further work by @Sauers_ details the standalone kaomoji scoring method, shows that layer-18 activations track kaomoji choices more closely than transcript ratings and causally shift them when steered using a direction from kaomoji-free stories, and finds that system-prompted opening kaomoji still reflect model outcomes while favoring the user&amp;#39;s mood.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnfjI_bEAA_Ygj.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123974958028386454&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hand-crafting single MLP neurons to steer transformer behavior</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123973677280891245</link>
+<guid isPermaLink="false">2123973677280891245</guid>
+<pubDate>Sat, 21 Nov 2026 02:56:00 GMT</pubDate>
+<category>steering</category><category>interp</category>
+<description>&lt;p&gt;Single MLP neurons constructed by hand without an optimizer can be inserted directly into a transformer to alter its behavior in targeted ways. Using simple mechanistic interpretability and word-vector intuitions, @voooooogel walks through building three single-neuron interventions: one that makes a model answer coding questions like Shakespeare, one that makes it reply rudely to rude users, and one that decensors an open-source Chinese model on sensitive topics. Shared as a work-in-progress notebook draft with code, the examples illustrate how word-level representations can implement new conditional behaviors inside a model.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXnezWobwAAWttT.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXhmTuBbsAApeQf.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2123973677280891245&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Attention introspection and verbal attention control in Qwen 3 32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123375615139053778</link>
+<guid isPermaLink="false">2123375615139053778</guid>
+<pubDate>Thu, 19 Nov 2026 11:19:31 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Adds norm-matched residual activation control showing model distinguishes attention boosts from activation additions.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXe-3eJbUAAEMEk.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXejgCiaoAAsOKR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123375615139053778&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attention introspection and verbal attention control in Qwen 3 32B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123351512810393908</link>
+<guid isPermaLink="false">2123351512810393908</guid>
+<pubDate>Thu, 19 Nov 2026 09:43:45 GMT</pubDate>
+<category>interp</category><category>steering</category>
+<description>&lt;p&gt;Qwen 3 32B can introspect on and steer its attention. Boosting attention to one of four paragraphs while it reads and answers an introspection prompt makes it increasingly report the boost and name the target, implying privileged access; it also identifies naturally most-attended paragraphs above chance and guesses boosted words better despite denying injection. Prompting it to focus on or ignore a target during an unrelated math task shifts answer-token attention relative to a neutral mention, rising abruptly in early-mid layers (peaking at layer 28) with slight bleed-over. Further work by @Sauers_ extends this to show Qwen 3 32B can distinguish attention boosts from magnitude-matched activation injections across layers 21–53, reporting a change and naming the right paragraph more often for attention boosts and choosing &amp;quot;attention&amp;quot; over &amp;quot;activations&amp;quot; more frequently when attention was boosted, though it favors &amp;quot;attention&amp;quot; in both cases.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXejgCiaoAAsOKR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2123351512810393908&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Chain lens extracts multi-token concepts from hidden states via MTP heads</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122526820134498778</link>
+<guid isPermaLink="false">2122526820134498778</guid>
+<pubDate>Tue, 17 Nov 2026 03:06:43 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Applies chain lens to Qwen 3.6 27B on a joke prompt, showing bilingual latents.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXS6zCEacAAegAa.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2122526820134498778&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Circuit tracing in Neuron Lens reveals legible feature pathways</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122493343674356097</link>
+<guid isPermaLink="false">2122493343674356097</guid>
+<pubDate>Tue, 17 Nov 2026 00:53:41 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Catalogs more Qwen 3 sizes, fixes Gemma input reads, and enables search.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXScWcNXIAEErrR.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/_a9lim/status/2122493343674356097&quot;&gt;@_a9lim on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Stronger LLMs perform worse on AI safety research taste without a shortcut</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122446895624634840</link>
+<guid isPermaLink="false">2122446895624634840</guid>
+<pubDate>Mon, 16 Nov 2026 21:49:07 GMT</pubDate>
+<category>evals</category><category>interp</category>
+<description>&lt;p&gt;An audit by @fjzzq2002 of Anthropic’s TASTE benchmark finds that simply picking the AI safety proposal with fewer mechanistic interpretability terms outperforms every tested LLM. Splitting the 92 proposal pairs by whether interpretability term counts differ, rubric-only evaluations of 28 models show accuracy on the non-interpretability subset declines as Epoch Capabilities Index scores rise, leaving most models below chance. Nearly all OpenAI models score significantly below chance and overwhelmingly side against experts when reaching consensus, suggesting either that research taste resists scaling or that capabilities can advance without safety judgment.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRxd_GXEAEXoDD.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/fjzzq2002/status/2122446895624634840&quot;&gt;@fjzzq2002 on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Deep-dreamed neuron and chain-lens visualizations in Qwen 3.6 27B</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2122426730170466336</link>
+<guid isPermaLink="false">2122426730170466336</guid>
+<pubDate>Mon, 16 Nov 2026 20:28:59 GMT</pubDate>
+<category>interp</category><category>multimodal</category>
+<description>&lt;p&gt;Deep-dreamed images optimized to activate individual neurons or layer-60 chain-lens phrases in Qwen 3.6 27B produce recognizable visual motifs paired with matching internal caption readouts. Targets spanning early- and mid-layer neurons as well as late-layer phrases—such as &amp;quot;a cat wearing a crown,&amp;quot; &amp;quot;a model dreaming of itself,&amp;quot; and &amp;quot;the library of Babel&amp;quot;—yield noisy textures containing emerging shapes like mushrooms, storm spirals, map contours, and eyes alongside faint text fragments, which in turn elicit aligned layer-60 captions such as &amp;quot;eye storm hurricane&amp;quot; and &amp;quot;mushrooms mushrooms mushroom.&amp;quot; In follow-up work, @Sauers_ maximizes Qwen 27B internal directions to steer reported emotions, identity, and self-preservation; @cephaloform adapts this into a naturalistic cat photo that forces Qwen3.5-4B to recite lyrics; @_lyraaaa_—inspired by @0xSuman&amp;#39;s input-output image-space steering—triggers megalomaniac reasoning in Inkling 2 Mini via a single MoE neuron; and @chaotictransfem autonomously trains steering images that switch Inkling replies to German.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29qaoAELLiI.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29gaYAAyURF.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29jagAAIF5B.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXRf29iaQAAH75Q.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/voooooogel/status/2122426730170466336&quot;&gt;@voooooogel on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Llama 3.1 405B base simulates o1 chain of thought via in-context learning</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121863098248360097</link>
+<guid isPermaLink="false">2121863098248360097</guid>
+<pubDate>Sun, 15 Nov 2026 07:09:19 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Prompting Llama 3.1 405B base with 128 pages of o1 chain-of-thought traces causes it to simulate o1-style reasoning on a code debugging task. In the output from @Sauers_, the base model generates multi-step diagnostic analysis of failing variant-processing functions, weighs alternative fixes, and draws conclusions in the style of o1&amp;#39;s chain of thought. @Sauers_ highlights this as evidence that base models do not simply draw on pretraining to adopt an entity, but are natively capable of out-of-distribution in-context learning.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/GZENL2hW8AA5DOb.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2121863098248360097&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ Frontier LLMs natively read, write, and patch neural network weights</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121773683924668808</link>
+<guid isPermaLink="false">2121773683924668808</guid>
+<pubDate>Sun, 15 Nov 2026 01:14:01 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Tests open-weight Qwen/Muse readers predicting weight-edit effects without inference, finding self-reading and no-op caveats.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXIN6d0a4AA6Gdt.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/crazyMLguy/status/2121773683924668808&quot;&gt;@crazyMLguy on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121508254555758609</link>
+<guid isPermaLink="false">2121508254555758609</guid>
+<pubDate>Sat, 14 Nov 2026 07:39:18 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;Tests limb removal in body-map probing, finding localized shifts and shared limb-loss direction&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HXEbqUdaEAAghmA.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2121508254555758609&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121133135765381619</link>
+<guid isPermaLink="false">2121133135765381619</guid>
+<pubDate>Fri, 13 Nov 2026 06:48:42 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;Applies body-sensation steering across human, dog, and robot personas in Qwen3-32B.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW_HL3ra0AAxhw7.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2121133135765381619&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cosine similarity of split Q/K/V attention-residual queries in Inkling 2 Small</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2121004931721404902</link>
+<guid isPermaLink="false">2121004931721404902</guid>
+<pubDate>Thu, 12 Nov 2026 22:19:16 GMT</pubDate>
+<category>interp</category>
+<description>&lt;p&gt;Pairwise cosine similarities across all 112 learned depth queries in @SonglinYang4&amp;#39;s Inkling 2 Small checkpoint—which introduces attention residuals with a Q/K/V split—reveal structured separation across depth and sublayer type. Plotting the heatmap in forward order across six-layer blocks, @stochasticchasm finds that the split Q, K, and V stream queries become much more dissimilar both to one another and to standard attention-residual queries specifically in the later layers. Across the network, MLP and attention queries also remain consistently distinct from each other, producing a checkerboard pattern within and across blocks.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW9Sb2hagAAp9iR.png?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/stochasticchasm/status/2121004931721404902&quot;&gt;@stochasticchasm on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120636082199089176</link>
+<guid isPermaLink="false">2120636082199089176</guid>
+<pubDate>Wed, 11 Nov 2026 21:53:36 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;Probes Qwen3 self-reference height via linear size ruler across scales and height instructions&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW4DG8ua4AAdPcX.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2120636082199089176&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>↳ LLM internal states form a spatial body map that sharpens with scale</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2120625446689890650</link>
+<guid isPermaLink="false">2120625446689890650</guid>
+<pubDate>Wed, 11 Nov 2026 21:11:20 GMT</pubDate>
+<category>probing</category><category>interp</category>
+<description>&lt;p&gt;Aligns action states to body parts, steers sensation reports, and maps cross-morphology personas.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HW35fZFaQAApyff.jpg?name=large&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Sauers_/status/2120625446689890650&quot;&gt;@Sauers_ on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

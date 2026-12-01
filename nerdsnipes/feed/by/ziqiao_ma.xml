@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nerdsnipes: @ziqiao_ma</title>
+<link>https://lyraaaa.dev/nerdsnipes/</link>
+<atom:link href="https://lyraaaa.dev/nerdsnipes/feed/by/ziqiao_ma.xml" rel="self" type="application/rss+xml"/>
+<description>ML research rabbit holes from a handful of researchers on X, picked and summarized as they're posted</description>
+<language>en</language>
+<item>
+<title>More looping passes aid long-context tasks but not knowledge benchmarks</title>
+<link>https://lyraaaa.dev/nerdsnipes/#2123873363605201085</link>
+<guid isPermaLink="false">2123873363605201085</guid>
+<pubDate>Fri, 20 Nov 2026 20:17:24 GMT</pubDate>
+<category>evals</category><category>multimodal</category>
+<description>&lt;p&gt;Alongside Inkling 2 Mini, a compact fixed-loop transformer from @thinkymachines small enough for a laptop yet capable of agentic work and stronger than Inkling 1.0 in almost every way at a tiny fraction of its size, @ziqiao_ma and colleagues released TML-d24-varloop-research, a variable-looped model that removes the fixed pass limit. Evaluating it across different numbers of looping passes showed that extra passes improve performance on long-context benchmarks such as GraphWalks BFS and MRCR v2, whereas knowledge-intensive benchmarks including AA-Omniscience, SimpleQA Verified, SimpleVQA, and WorldVQA do not benefit from additional loops.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/ziqiao_ma/status/2123873363605201085&quot;&gt;@ziqiao_ma on x&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
